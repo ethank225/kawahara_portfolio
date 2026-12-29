@@ -452,6 +452,7 @@ const LOAD={back:.15,top:.185}, FREE=BEAT.hit+.1;            // no scroll positi
 let goal=0, now=0, last=0, live=false, stop=0, struck=-1e9, sunk=-1e9;
 const toBeat=q=>calm.matches?q:q<LOAD.back?q/LOAD.back*BEAT.back:q<LOAD.top?mix(BEAT.back,BEAT.top,k(q,LOAD.back,LOAD.top)):mix(FREE,.955,k(q,LOAD.top,1));
 const read=()=>{const all=Math.max(1,$('track').offsetHeight-innerHeight); goal=toBeat(clamp(scrollY/all))};
+const buzz=ms=>{try{if(navigator.vibrate&&(!navigator.userActivation||navigator.userActivation.hasBeenActive))navigator.vibrate(ms)}catch(e){}};   // browsers refuse vibration before the first tap
 function tick(ts){
   const dt=clamp((ts-last)/1000||.016,0,.05), was=now; last=ts;
   if(calm.matches) now=goal;
@@ -460,10 +461,10 @@ function tick(ts){
     if(d>0&&now<FREE){const real=.82*dt*(BEAT.roll-BEAT.hit)/path.time; d=now>=BEAT.top-.002&&now<BEAT.hit?real:Math.min(d,real)}     // real time through the strike
     now+=d; if(Math.abs(goal-now)<.00008) now=goal;
     if(was<BEAT.hit&&now>=BEAT.hit){                        // contact: freeze for a beat, kick, tick
-      now=BEAT.hit; stop=ts+45; struck=ts; try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}
+      now=BEAT.hit; stop=ts+45; struck=ts; buzz(10)
     }
   }
-  if(!calm.matches&&was<SUNK&&now>=SUNK){sunk=ts; try{navigator.vibrate&&navigator.vibrate(14)}catch(e){}} else if(now<SUNK) sunk=-1e9;
+  if(!calm.matches&&was<SUNK&&now>=SUNK){sunk=ts; buzz(14)} else if(now<SUNK) sunk=-1e9;
   plop=calm.matches?1:clamp((ts-sunk)/1000/CLUNK); const thud=plop<1?Math.exp(-plop*9)*Math.sin(plop*34)*LW*.5:0;
   const t=clamp((ts-struck)/460), a=calm.matches?0:Math.exp(-t*7)*(1-t), s=(ts-struck)/1000;
   jolt={t:calm.matches?1:t,x:a*LW*.5*Math.cos(s*60)*path.h[0],y:a*LW*.2*Math.sin(s*74)+thud,go:calm.matches?0:mix(jolt.go,clamp(Math.abs(now-was)/dt/.22),.35)};
