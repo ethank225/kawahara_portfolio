@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ethan Kawahara’s portfolio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ethan Kawahara is an informatics and data science student at the University of Washington. Work at Amazon Web Services, Brooks Running and UW Information Technology, plus projects.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ethan Kawahara’s portfolio">
+<meta property="og:description" content="Ethan Kawahara is an informatics and data science student at the University of Washington. Work at Amazon Web Services, Brooks Running and UW Information Technology, plus projects.">
+<meta property="og:url" content="https://ethankawahara.com/">
+<link rel="canonical" href="https://ethankawahara.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='25' rx='14' ry='5.5' fill='%2312110f'/%3E%3Ccircle cx='16' cy='13' r='10' fill='%23F7F4EC' stroke='%2312110f' stroke-width='2.6'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Shippori Antique";src:url(data:font/woff2;base64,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) format("woff2");font-display:block}
+:root{color-scheme:light;--paper:#F7F4EC;--ink:#12110f}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font:17px/1.4 "Shippori Antique","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif}
+#track{height:502vh;position:relative}
+#stage{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden}
+canvas{display:block;width:100%;height:100%}
+.over{position:absolute;inset:0 0 auto;height:100vh;height:100svh;pointer-events:none}
+.open{position:absolute;inset:0;padding:0 max(6vw,20px)}
+.open h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.cue{position:absolute;margin:0;right:max(6vw,24px);bottom:max(6vh,28px);display:grid;justify-items:center;gap:10px;font-size:17px;line-height:1}
+.cue svg{display:block;width:38px;height:61px;overflow:visible;animation:bob 1.9s cubic-bezier(.45,0,.3,1) infinite}
+.cue .ink{fill:none;stroke:var(--ink);stroke-width:4.500;stroke-linecap:round;stroke-linejoin:round}
+@keyframes bob{0%,30%{transform:none}55%{transform:translateY(12px)}78%,100%{transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.cue svg{animation:none}}
+.skip{position:absolute;left:-999px;top:12px;z-index:3;padding:12px 16px;background:var(--paper);color:var(--ink)}.skip:focus{left:12px}
+
+#watch{position:fixed;z-index:5;right:max(clamp(8px,1.9vw,30px),calc((100vw - 1240px)/4 - 20px));bottom:max(14px,env(safe-area-inset-bottom));width:clamp(140px,13vw,198px);padding:0;border:0;background:none;color:inherit;font:inherit;pointer-events:none;opacity:0;visibility:hidden}
+#watch.done{pointer-events:auto;cursor:pointer}#watch:focus-visible{outline:3px solid var(--paper);outline-offset:4px;border-radius:12px}
+#watch{aspect-ratio:150/200}#w-cv{pointer-events:none;position:absolute;left:50%;top:50%;width:196%;height:auto;aspect-ratio:1/1.12;max-width:none;transform:translate(-50%,-50%)}
+@media print{#watch,#track2{display:none}}
+#track2{position:absolute;inset:0;overflow:hidden;pointer-events:none}#lane{position:absolute;left:0;top:0;display:block}#lane .ln{fill:#978F7F;transition:fill 1.1s ease-out}#lane .ln.hit{fill:#FBF9F3;transition:none}
+#runner{position:absolute;left:0;top:0;will-change:transform;opacity:.92}@media (max-width:700px){#runner{opacity:.58}}
+#cv{text-shadow:2px 0 var(--ink),-2px 0 var(--ink),0 2px var(--ink),0 -2px var(--ink),1.500px 1.500px var(--ink),-1.500px 1.500px var(--ink),1.500px -1.500px var(--ink),-1.500px -1.500px var(--ink)}
+#work{position:relative;max-width:1240px;margin:0 auto;padding:0 max(6vw,20px) calc(clamp(140px,13vw,198px)*1.4 + 56px);font-size:17px;line-height:1.6;color:#BDB6A7}
+#work a{color:var(--paper);text-decoration-thickness:2px;text-underline-offset:5px;overflow-wrap:anywhere}
+#work a:hover{color:var(--ink);background:var(--paper);text-shadow:none}#work :is(a,summary):focus-visible{outline:3px solid var(--paper);outline-offset:4px}
+#work p{margin:0}
+#work .intro{padding-top:clamp(84px,17vh,190px);max-width:26ch;font-size:clamp(26px,3vw,38px);line-height:1.22;letter-spacing:-.012em;color:var(--paper);text-wrap:pretty}
+#work .links{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:22px}.links a{padding:8px 0}
+#work section{margin-top:clamp(84px,14vh,136px)}
+#work h2{margin:0 0 18px;font-weight:400;font-size:17px;line-height:1.5;color:#BDB6A7}
+.made{border-top:2px solid #3b362d;scroll-margin-top:12vh}.made:last-of-type{border-bottom:2px solid #3b362d}
+.made summary{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr) 190px 24px;gap:0 28px;align-items:center;padding:24px 0;cursor:pointer;list-style:none}
+.made summary::-webkit-details-marker{display:none}
+.name{font-size:clamp(25px,2.900vw,37px);line-height:1.2;letter-spacing:-.018em;color:var(--paper)}
+.role{display:block;margin-top:5px;font-size:17px;line-height:1.4;letter-spacing:0;color:var(--paper)}.nb{white-space:nowrap}.what{line-height:1.45;text-wrap:pretty}.year{grid-column:3;line-height:1.45;text-align:right;white-space:nowrap}
+.made summary svg{width:24px;height:24px;fill:none;stroke:var(--paper);stroke-width:5;stroke-linecap:round;overflow:visible;transition:transform .35s cubic-bezier(.3,0,.2,1)}
+.made summary:hover :is(.what,.year){color:var(--paper)}.made[open] summary svg{transform:rotate(45deg)}
+.more{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr) 190px 24px;gap:44px 28px;padding:6px 0 52px}.story,.plain>div{grid-column:2/-1}.k,.lead{color:var(--paper)}.k{display:block;margin-bottom:3px}#work .facts .refs a{display:table}@media (min-width:921px){.name:has(+.year){grid-column:1/3}}
+#work .facts a{display:inline-block;padding:6px 0}
+.story{display:grid;gap:14px;align-content:start;max-width:64ch}
+#work .plain{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr) 190px 24px;gap:0 28px;border-top:2px solid #3b362d;padding-top:22px}
+#work .plain+.plain{margin-top:44px}.plain>div{display:grid;gap:8px;max-width:64ch}.plain p:first-child{color:var(--paper)}#skills-h+div p{color:var(--paper)}
+@supports (interpolate-size:allow-keywords){@media (prefers-reduced-motion:no-preference){.made{interpolate-size:allow-keywords}.made::details-content{height:0;overflow:clip;transition:height .42s cubic-bezier(.3,0,.2,1),content-visibility .42s allow-discrete}.made[open]::details-content{height:auto}}}
+@media (prefers-reduced-motion:reduce){.made summary svg{transition:none}}
+#under{position:relative;margin-top:-36vh;--fade:clamp(220px,42vh,520px);background:linear-gradient(var(--ink),var(--ink)) 0 calc(var(--fade) - 1px)/100% 100% no-repeat;color:var(--paper);overflow:hidden;overflow:clip}
+.crust{position:relative;height:var(--fade);background:linear-gradient(rgb(18 17 15/0.0000) 0.00%,rgb(18 17 15/0.0015) 3.12%,rgb(18 17 15/0.0063) 6.25%,rgb(18 17 15/0.0150) 9.38%,rgb(18 17 15/0.0282) 12.50%,rgb(18 17 15/0.0459) 15.62%,rgb(18 17 15/0.0684) 18.75%,rgb(18 17 15/0.0955) 21.88%,rgb(18 17 15/0.1272) 25.00%,rgb(18 17 15/0.1633) 28.12%,rgb(18 17 15/0.2034) 31.25%,rgb(18 17 15/0.2470) 34.38%,rgb(18 17 15/0.2937) 37.50%,rgb(18 17 15/0.3430) 40.62%,rgb(18 17 15/0.3942) 43.75%,rgb(18 17 15/0.4468) 46.88%,rgb(18 17 15/0.5000) 50.00%,rgb(18 17 15/0.5532) 53.12%,rgb(18 17 15/0.6058) 56.25%,rgb(18 17 15/0.6570) 59.38%,rgb(18 17 15/0.7063) 62.50%,rgb(18 17 15/0.7530) 65.62%,rgb(18 17 15/0.7966) 68.75%,rgb(18 17 15/0.8367) 71.88%,rgb(18 17 15/0.8728) 75.00%,rgb(18 17 15/0.9045) 78.12%,rgb(18 17 15/0.9316) 81.25%,rgb(18 17 15/0.9541) 84.38%,rgb(18 17 15/0.9718) 87.50%,rgb(18 17 15/0.9850) 90.62%,rgb(18 17 15/0.9937) 93.75%,rgb(18 17 15/0.9985) 96.88%,rgb(18 17 15/1.0000) 100.00%)}
+@media (max-width:920px){.more,#work .plain{grid-template-columns:minmax(0,1fr)}.story,.plain>div{grid-column:1}.more{gap:18px}.story+.facts{margin-top:22px}.made summary{grid-template-columns:minmax(0,1fr) 24px;gap:5px 20px;padding:22px 0}.made summary>span{grid-column:1}.year{text-align:left}.made summary svg{grid-area:1/2}}
+@media print{.made::details-content{content-visibility:visible;height:auto}}
+@media (max-aspect-ratio:1/1){#under{margin-top:-40vh}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to my work</a>
+
+<main>
+<div id="track">
+  <div id="stage">
+    <canvas id="c" role="img" aria-label="Ink animation driven by scrolling: a blade putter strikes a golf ball lettered Ethan Kawahara, which rolls in across blank paper, slows, hangs on the lip of the hole, and drops."></canvas>
+    <div class="over">
+      <div class="open" id="open">
+        <h1>Ethan Kawahara’s portfolio</h1>
+        <div class="cue">Scroll
+          <svg viewBox="0 0 38 61" aria-hidden="true"><path class="ink" d="M19 3V57M4 42L19 57L34 42"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- resume content -->
+<div id="under">
+<div class="crust" aria-hidden="true"></div>
+<div id="track2" aria-hidden="true"><svg id="lane"></svg><canvas id="runner"></canvas></div>
+<div id="work">
+<div id="cv">
+  <p class="intro">Informatics and data science student at the University of Washington, graduating June 2027.</p>
+  <p class="links"><a href="mailto:ekawah@uw.edu">ekawah@uw.edu</a><a href="https://linkedin.com/in/ethankawahara">LinkedIn</a><a href="https://drive.google.com/file/d/1gZUo50vLg5sCLQxBa_1ISUie2FpmcEx7/view?usp=sharing">Resume</a></p>
+  <section aria-labelledby="work-h"><h2 id="work-h">Work</h2>
+    <details class="made" id="aws">
+      <summary><span class="name">Amazon Web Services<span class="role">Software Development Engineer Intern</span></span><span class="year">Jun to Sep 2026</span><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 4.500V29.500M4.500 17H29.500"/></svg></summary>
+      <div class="more"><div class="facts"><p class="lead">RDS Elasticity Operations Console</p><p>Redmond, Washington</p><p>React, backend service/API design, AWS RDS internals</p><p class="refs"><a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/sqlserver-byom.html">AWS docs: Bring Your Own Media</a><a href="https://aws.amazon.com/blogs/database/unlock-license-mobility-with-bring-your-own-media-on-fully-managed-amazon-rds-for-sql-server/">AWS blog: Unlock license mobility</a></p></div><div class="story"><p><span class="k">The problem</span>Custom Engine Versions (CEVs), built from the SQL Server media customers bring to RDS, weren’t treated as a first class resource. Their metadata was scattered across 4+ sources the on-call team had to pull together by hand during incidents.</p><p><span class="k">What I built</span>A backend service that unifies this metadata into a single source of truth, plus the React front-end for the team’s operations console, cutting time to resolve version-related incidents.</p><p><span class="k">What I learned</span>What it takes to build software at scale inside a system as complex as RDS, and to make it something an on-call team can trust in the middle of an incident.</p></div></div>
+    </details>
+    <details class="made" id="brooks-ai">
+      <summary><span class="name">Brooks Running<span class="role">AI Product Specialist</span></span><span class="year">Oct 2025 to May 2026</span><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 4.500V29.500M4.500 17H29.500"/></svg></summary>
+      <div class="more"><div class="facts"><p class="lead">Run Research Mobile Platform</p><p>Seattle, Washington</p><p>Swift/iOS, Bluetooth LE, Movella SDK, SQL + blob storage</p></div><div class="story"><p><span class="k">The problem</span>Researchers collected IMU sensor data through a slow, manual desktop workflow that didn’t scale past small, lab-controlled studies.</p><p><span class="k">What I built</span>An iOS app that records, exports, and auto-tags data from multiple Bluetooth sensors, then syncs sessions to the cloud. Cut export time 3x and scaled data collection from ~30 runners in a lab to 100+ runners in real-world conditions.</p><p><span class="k">What I learned</span>How to manage concurrent state across unreliable Bluetooth connections, and how much infrastructure work goes into making a research tool usable by non-technical people in the field.</p></div></div>
+    </details>
+    <details class="made" id="brooks-data">
+      <summary><span class="name">Brooks Running<span class="role">Data Science Intern</span></span><span class="year">Jun to Sep 2025</span><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 4.500V29.500M4.500 17H29.500"/></svg></summary>
+      <div class="more"><div class="facts"><p class="lead">Run Behavior &amp; Product Experience Analysis</p><p>Seattle, Washington</p><p>Python, TS2Vec, K-means/PCA, Dynamic Time Warping, pandas</p></div><div class="story"><p><span class="k">The problem</span>Brooks had wearable running data and shoe perception surveys, but no way to connect them. Supervised models couldn’t predict satisfaction because the data was too skewed toward positive responses.</p><p><span class="k">What I built</span>A clustering pipeline that uses TS2Vec to turn each runner’s training history into a time-series vector, then K-means to group runners into Beginner/Intermediate/Advanced profiles. Comparing these against survey answers surfaced segment-specific product feedback to guide design and wear-test recruiting.</p><p><span class="k">What I learned</span>When to abandon a modeling approach. Switching to unsupervised clustering on behavior alone unlocked signal the original approach couldn’t find.</p></div></div>
+    </details>
+    <details class="made" id="uw-it">
+      <summary><span class="name">UW Information Technology<span class="role">Student Software Engineer</span></span><span class="year">Oct 2025 to Mar 2026</span><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 4.500V29.500M4.500 17H29.500"/></svg></summary>
+      <div class="more"><div class="facts"><p class="lead">HuskyFetch: Synthetic Student Generation</p><p>Seattle, Washington</p><p>Python, SDV (CTGAN, TVAE, Gaussian Copula), pandas, SQL Server</p><p class="refs"><a href="https://escience.washington.edu/huskyfetch-api/">HuskyFetch API</a></p></div><div class="story"><p><span class="k">The problem</span>UW IT needed to share student data for analytics and testing, but real records carry PII and re-identification risk, even after names are removed.</p><p><span class="k">What I built</span>A pipeline that trains multiple synthesis methods on k-anonymized student data, then checks every synthetic row against the real data and rejects exact matches, with a unified CLI to run and compare any method.</p><p><span class="k">What I learned</span>How to evaluate synthetic data on two axes at once: statistical fidelity to the real distribution, and actual privacy risk.</p></div></div>
+    </details>
+    <details class="made" id="uw-football">
+      <summary><span class="name">UW Football<span class="role">Data Science Intern</span></span><span class="year">Jun to Aug 2024</span><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 4.500V29.500M4.500 17H29.500"/></svg></summary>
+      <div class="more"><div class="facts"><p class="lead">Automated Weekly Workout Reports</p><p>Seattle, Washington</p><p>Python, Matplotlib, Seaborn, pandas</p></div><div class="story"><p><span class="k">The problem</span>Coaching staff needed to track weekly performance trends across 105 athletes’ velocity-based lifting data, but reviewing raw numbers by hand didn’t scale.</p><p><span class="k">What I built</span>Python scripts that automated weekly workout reports, plus dashboards and graphs designed to be read at a glance by coaching staff, not just other analysts.</p><p><span class="k">What I learned</span>How to communicate technical work to a non-technical audience. I learned to design for the reader, not for myself.</p></div></div>
+    </details>
+  </section>
+  <section aria-labelledby="own-h"><h2 id="own-h">Projects</h2>
+    <details class="made" id="dawgfinder">
+      <summary><span class="name">DawgFinder<span class="role">Co-Founder</span></span><span class="what">LLM-powered course search platform</span><span class="year">Feb 2025 to Mar 2026</span><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 4.500V29.500M4.500 17H29.500"/></svg></summary>
+      <div class="more"><div class="facts"><p>Seattle, Washington</p><p>Next.js/React, Python, vector search, SQL, custom reranking, cloud ETL</p><p class="refs"><a href="https://drive.google.com/file/d/16-EI3E23EXKS9JPnqd3T9nltKXFYHDWZ/view?usp=sharing">View project</a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7312560535974096896/">LinkedIn post</a></p></div><div class="story"><p><span class="k">The problem</span>UW course data lives across multiple disconnected platforms, and pure text-to-SQL breaks on it: “easy CS classes with Professor Smith” has to match an instructor, a department code, and a sense of “easy” all at once.</p><p><span class="k">What I built</span>A cloud ETL pipeline that consolidates 13K+ records across 4 platforms, plus a custom reranker that fuses vector similarity with SQL results into one ranked list. Shipped to production, reaching 70K+ impressions, 3K+ active users, and 10K+ queries.</p><p><span class="k">What I learned</span>Combining structured and unstructured retrieval, rather than choosing one, is what actually fixes entity-resolution failures at scale.</p></div></div>
+    </details>
+    <details class="made" id="liveline">
+      <summary><span class="name">LiveLine</span><span class="what">Latency arbitrage trading engine</span><span class="year">Mar 2025</span><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 4.500V29.500M4.500 17H29.500"/></svg></summary>
+      <div class="more"><div class="facts"><p>Python/FastAPI, React, WebSockets/SSE, Supabase, Kalshi API, MLB Stats API</p><p class="refs"><a href="https://github.com/ethank225/LiveLine">GitHub</a></p></div><div class="story"><p><span class="k">The problem</span>Kalshi lists real-money markets on MLB games. Exploiting a mispricing means computing each win-probability shift in real time and acting on it before the market corrects, without blowing up capital on a bad fill or a stale price.</p><p><span class="k">What I built</span>A win-expectancy engine that scores every possible at-bat outcome, ranks trades by expected value after fees and spread, and surfaces the single best one per batting event. Layered guards catch a bad trade or a losing streak before it costs real money.</p><p><span class="k">What I learned</span>How to build a real-time system where correctness under failure matters more than the happy path. The edge is real but small and liquidity-capped.</p></div></div>
+    </details>
+    <details class="made" id="caniswim">
+      <summary><span class="name">CanISwimAtTheCut</span><span class="what">Swim safety for the Montlake Cut</span><span class="year">Mar 2025</span><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 4.500V29.500M4.500 17H29.500"/></svg></summary>
+      <div class="more"><div class="facts"><p>Cloudflare Workers, React/Vite/Tailwind, Supabase, Cloudflare KV</p><p class="refs"><a href="http://caniswimatthecut.com/">caniswimatthecut.com</a><a href="https://github.com/ethank225/caniswimatthecut">GitHub</a></p></div><div class="story"><p><span class="k">The problem</span>Whether the Montlake Cut is safe to swim in depends on water temperature, weather, sewer overflows, and police activity, all scattered across different city and county data sources.</p><p><span class="k">What I built</span>A dashboard that pulls each source live and runs it through a strict rule cascade to produce one of five verdicts: Heck yes, Yes, Maybe, Brrr, or Nope. Backed by a 90-day history grid and community reports.</p><p><span class="k">What I learned</span>How to design around a hostile upstream API, and to store data by how fast each source actually changes.</p></div></div>
+    </details>
+  </section>
+  <section class="plain" aria-labelledby="school-h"><h2 id="school-h">Education</h2>
+    <div><p>University of Washington</p><p>B.S. Informatics: Data Science<br>Minor in Applied Math &amp; Data Science<br>GPA 3.7/4.0</p></div>
+  </section>
+  <section class="plain" aria-labelledby="skills-h"><h2 id="skills-h">Skills</h2>
+    <div><p>Python, SQL, Java, JavaScript, Swift, Ruby, R, React, Flask</p><p>AWS (Lambda, S3), PostgreSQL, PyTorch, pandas, LLMs/RAG, Git, Docker</p></div>
+  </section>
+</div>
+</div>
+</div>
+<button id="watch" type="button" disabled aria-label="Stopwatch"><canvas id="w-cv" aria-hidden="true"></canvas></button>
+</main>
+<script>
+{
+/* ---------- setup ---------- */
+const PAPER='#F7F4EC', INK='#12110f', SHADOW='#DAD3C3', TONE='#E9E4D8', LIT='#F1EDE4', STEEL='#E4E0D5', SIDE='#C4BCAC', DEEP='#B3AB9A', DARK='#978F7F';
+const $=id=>document.getElementById(id);
+const cv=$('c'); let g=cv.getContext('2d');
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+let W=0,H=0,tall=false, ink=INK, paper=PAPER;
+const TAU=Math.PI*2, D=Math.PI/180;
+const clamp=(x,a=0,b=1)=>x<a?a:x>b?b:x, mix=(a,b,t)=>a+(b-a)*t;
+const k=(p,a,b)=>clamp((p-a)/(b-a));                       // progress of p through a..b
+const inOut=t=>t*t*(3-2*t), out=t=>1-(1-t)**3;
+
+/* ---------- the pen: every line is a filled shape with pressure ---------- */
+const poly=(P,close)=>{const q=new Path2D();P.forEach((v,i)=>i?q.lineTo(v[0],v[1]):q.moveTo(v[0],v[1]));if(close)q.closePath();return q};
+const egg=(cx,cy,rx,ry,am=.005,a0=0,a1=TAU)=>[...Array(73)].map((_,i)=>{const a=mix(a0,a1,i/72),m=1+am*(Math.sin(2*a+.8)+.7*Math.sin(3*a+2.1));return [cx+Math.cos(a)*rx*m,cy+Math.sin(a)*ry*m]});
+const brush=(q,w,col=ink)=>{g.strokeStyle=col;g.lineWidth=w;g.lineCap=g.lineJoin='round';g.stroke(q)};
+const wash=c=>{g.fillStyle=c;g.fillRect(0,0,W,H)};
+
+/* ---------- the ball: a real rotating sphere, inked ---------- */
+const norm=v=>{const l=Math.hypot(...v);return v.map(x=>x/l)};
+const DIM=(()=>{                                           // icosahedral dimple lattice
+  const t=(1+Math.sqrt(5))/2, V=[[-1,t,0],[1,t,0],[-1,-t,0],[1,-t,0],[0,-1,t],[0,1,t],[0,-1,-t],[0,1,-t],[t,0,-1],[t,0,1],[-t,0,-1],[-t,0,1]];
+  const F=[[0,11,5],[0,5,1],[0,1,7],[0,7,10],[0,10,11],[1,5,9],[5,11,4],[11,10,2],[10,7,6],[7,1,8],[3,9,4],[3,4,2],[3,2,6],[3,6,8],[3,8,9],[4,9,5],[2,4,11],[6,2,10],[8,6,7],[9,8,1]];
+  const f=5, seen=new Map();
+  for(const [a,b,c] of F) for(let i=0;i<=f;i++) for(let j=0;j<=f-i;j++){
+    const q=norm([0,1,2].map(m=>(V[a][m]*i+V[b][m]*j+V[c][m]*(f-i-j))/f)); seen.set(q.map(x=>x.toFixed(3)).join(),q);
+  }
+  return [...seen.values()];
+})();
+// "Ethan Kawahara" as letter outlines, [u,v,u,v,...] in thousandths of a radian, wrapped onto the sphere.
+// Printed twice, like a real ball: side A faces us on the lip, side B faces us on the first screen.
+const NAME=[[[-163,-187,-163,-169,-207,-169,-251,-169,-251,-129,-195,-129,-195,-111,-251,-111,-251,-66,-207,-66,-163,-66,-163,-47,-199,-47,-235,-47,-272,-47,-272,-82,-272,-117,-272,-152,-272,-187]],[[-86,-131,-105,-131,-105,-76,-105,-73,-105,-70,-104,-67,-103,-66,-101,-65,-98,-65,-96,-65,-93,-66,-88,-67,-88,-47,-95,-46,-101,-45,-106,-45,-112,-45,-116,-46,-119,-48,-122,-51,-124,-53,-125,-56,-125,-59,-125,-63,-126,-67,-126,-99,-126,-131,-144,-131,-144,-147,-126,-147,-126,-175,-105,-175,-105,-147,-86,-147]],[[30,-111,30,-79,30,-47,10,-47,10,-80,10,-100,10,-108,9,-114,7,-120,4,-125,0,-128,-5,-130,-10,-131,-14,-131,-19,-129,-23,-127,-27,-124,-30,-120,-33,-116,-35,-110,-37,-103,-37,-96,-37,-47,-57,-47,-57,-82,-57,-117,-57,-152,-57,-187,-37,-187,-37,-134,-33,-138,-29,-142,-24,-145,-18,-148,-13,-149,-8,-150,1,-149,10,-146,18,-141,25,-134,29,-124,30,-111]],[[160,-63,151,-45,146,-46,141,-48,138,-50,135,-53,132,-56,131,-60,123,-52,111,-47,96,-45,88,-46,81,-47,75,-50,70,-53,66,-57,63,-61,61,-66,60,-70,59,-74,60,-81,62,-87,66,-93,71,-98,77,-101,85,-104,89,-105,94,-106,99,-106,104,-107,107,-107,109,-107,116,-108,123,-109,128,-110,128,-116,126,-121,123,-126,120,-130,114,-132,107,-132,102,-132,97,-131,92,-129,88,-126,85,-121,82,-116,63,-121,67,-129,72,-136,78,-141,86,-146,96,-148,107,-149,117,-148,126,-145,135,-141,141,-134,145,-126,147,-116,147,-111,147,-104,147,-96,147,-88,147,-82,147,-78,147,-75,148,-72,148,-70,149,-69,150,-67,152,-66,154,-64,157,-63,160,-63],[129,-94,128,-94,129,-93],[128,-94,125,-93,121,-93,116,-92,109,-92,102,-91,97,-90,92,-89,87,-87,83,-85,80,-82,78,-79,78,-75,78,-70,81,-67,85,-64,89,-63,94,-62,100,-61,103,-62,108,-63,112,-64,116,-67,120,-70,123,-74,126,-80,128,-86,128,-94]],[[273,-111,273,-79,273,-47,253,-47,253,-108,252,-114,250,-120,247,-125,243,-128,238,-130,233,-131,229,-131,225,-130,221,-128,217,-125,213,-122,211,-118,208,-113,206,-107,206,-101,206,-47,185,-47,185,-81,185,-114,185,-147,206,-147,206,-134,209,-138,214,-142,219,-145,224,-148,229,-149,234,-150,244,-149,253,-146,261,-141,268,-134,272,-124,273,-111]],[[-347,158,-372,158,-387,136,-403,114,-418,93,-444,120,-444,158,-465,158,-465,123,-465,88,-465,53,-465,18,-444,18,-444,55,-444,93,-427,74,-409,55,-392,37,-374,18,-348,18,-367,38,-386,58,-405,78]],[[-232,142,-241,160,-247,159,-251,157,-255,155,-258,152,-260,149,-262,145,-269,153,-281,158,-296,160,-304,159,-312,158,-318,155,-323,152,-327,148,-330,144,-331,139,-333,135,-333,131,-332,124,-330,118,-327,112,-322,107,-315,104,-308,101,-303,100,-298,99,-293,99,-289,98,-285,98,-284,98,-276,97,-269,96,-264,95,-265,89,-267,84,-269,79,-273,75,-278,73,-285,73,-291,73,-296,74,-300,76,-305,79,-308,84,-310,89,-329,84,-326,76,-321,69,-315,64,-307,59,-297,57,-286,56,-275,57,-266,60,-258,64,-252,71,-247,79,-246,89,-246,94,-246,101,-245,109,-245,117,-245,123,-245,127,-245,130,-245,133,-244,135,-244,136,-242,138,-241,139,-239,141,-236,142,-232,142],[-264,111,-264,111,-264,112],[-264,111,-267,112,-271,112,-276,113,-284,113,-290,114,-296,115,-301,116,-305,118,-309,120,-312,123,-314,126,-315,130,-314,135,-312,138,-308,141,-303,142,-298,143,-293,144,-289,143,-285,142,-281,141,-277,138,-273,135,-269,131,-267,125,-265,119,-264,111]],[[-122,123,-112,90,-103,58,-82,58,-90,83,-97,108,-105,133,-113,158,-129,158,-140,124,-150,91,-161,124,-171,158,-188,158,-195,133,-203,108,-211,83,-219,58,-198,58,-188,91,-179,123,-169,91,-159,58,-142,58]],[[38,142,29,160,24,159,19,157,16,155,13,152,10,149,9,145,1,153,-11,158,-26,160,-34,159,-41,158,-48,155,-52,152,-56,148,-59,144,-61,139,-62,135,-63,131,-62,124,-60,118,-56,112,-51,107,-45,104,-37,101,-33,100,-28,99,-23,99,-18,98,-15,98,-13,98,-6,97,1,96,6,95,5,89,4,84,1,79,-2,75,-8,73,-15,73,-20,73,-25,74,-30,76,-34,79,-37,84,-40,89,-59,84,-56,76,-51,69,-44,64,-36,59,-26,57,-15,56,-5,57,4,60,12,64,19,71,23,79,25,89,25,94,25,101,25,109,25,117,25,123,25,127,25,130,26,133,26,135,27,136,28,138,30,139,32,141,35,142,38,142],[7,111,6,111,7,112],[6,111,3,112,-1,112,-6,113,-13,113,-20,114,-26,115,-30,116,-35,118,-39,120,-42,123,-44,126,-44,130,-44,135,-41,138,-38,141,-33,142,-28,143,-23,144,-19,143,-15,142,-10,141,-6,138,-2,135,1,131,4,125,5,119,6,111]],[[151,94,151,126,151,158,131,158,131,125,131,105,131,97,130,91,128,85,125,80,121,77,116,75,111,74,106,74,102,76,98,78,94,81,91,85,88,89,85,95,84,102,84,109,84,158,63,158,63,123,63,88,63,53,63,18,84,18,84,71,87,67,92,63,97,60,102,57,108,56,112,55,122,56,131,59,139,64,145,71,150,81,151,94]],[[281,142,272,160,266,159,262,157,258,155,255,152,253,149,251,145,244,153,232,158,217,160,209,159,201,158,195,155,190,152,186,148,183,144,182,139,180,135,180,131,181,124,183,118,186,112,191,107,198,104,205,101,210,100,215,99,220,99,224,98,228,98,229,98,237,97,244,96,249,95,248,89,246,84,244,79,240,75,235,73,228,73,222,73,217,74,213,76,208,79,205,84,203,89,184,84,187,76,192,69,198,64,206,59,216,57,227,56,238,57,247,60,255,64,261,71,266,79,267,89,267,94,267,101,268,109,268,117,268,123,268,127,268,130,268,133,269,135,269,136,271,138,272,139,274,141,277,142,281,142],[249,111,249,111,249,112],[249,111,246,112,242,112,237,113,229,113,223,114,217,115,212,116,208,118,204,120,201,123,199,126,198,130,199,135,201,138,205,141,210,142,215,143,220,144,224,143,228,142,232,141,236,138,240,135,244,131,246,125,248,119,249,111]],[[323,75,333,65,344,58,358,56,358,78,356,77,354,77,353,77,349,78,345,79,340,80,336,82,332,85,329,88,326,92,325,96,323,100,323,158,303,158,303,124,303,91,303,58,323,58]],[[478,142,469,160,464,159,460,157,456,155,453,152,451,149,449,145,441,153,430,158,415,160,406,159,399,158,393,155,388,152,384,148,381,144,379,139,378,135,378,131,379,124,381,118,384,112,389,107,396,104,403,101,408,100,413,99,418,99,422,98,425,98,427,98,435,97,441,96,447,95,446,89,444,84,442,79,438,75,432,73,425,73,420,73,415,74,410,76,406,79,403,84,401,89,382,84,385,76,390,69,396,64,404,59,414,57,425,56,435,57,445,60,453,64,459,71,463,79,465,89,465,94,465,101,465,109,465,117,465,123,465,127,466,130,466,133,466,135,467,136,468,138,470,139,472,141,475,142,478,142],[447,111,447,111,447,112],[446,111,443,112,439,112,435,113,427,113,420,114,415,115,410,116,405,118,402,120,399,123,397,126,396,130,397,135,399,138,403,141,408,142,413,143,418,144,422,143,426,142,430,141,434,138,438,135,441,131,444,125,446,119,446,111]]].map(gl=>gl.map(c=>{const o=[];for(let i=0;i<c.length;i+=2){const u=c[i]/1000,v=c[i+1]/1000;o.push([Math.sin(u)*Math.cos(v),Math.sin(v),Math.cos(u)*Math.cos(v)])}return o}));
+let sides=[NAME], pits=DIM;
+function stamp(F){                                          // F places side B; dimples make way for both
+  const f=apply(F), inv=apply(flip(F)), under=v=>v[2]>0&&Math.abs(Math.atan2(v[0],v[2]))<.6&&Math.abs(Math.asin(v[1]))<.27;
+  sides=[NAME,NAME.map(gl=>gl.map(c=>c.map(f)))]; pits=DIM.filter(d=>!under(d)&&!under(inv(d)));
+}
+const LIGHT=norm([-.6,-.5,.62]);                           // the light stands out in front of the putter face, on the target side
+function ball(x,y,r,rot){
+  g.fillStyle=paper; g.fill(poly(egg(x,y,r,r),1));
+  g.save(); g.clip(poly(egg(x,y,r,r),1)); const dk=new Path2D(); dk.rect(x-r*2,y-r*2,r*4,r*4); dk.addPath(poly(egg(x-r*.2,y-r*.18,r*.98,r*.98),1)); g.fillStyle=TONE; g.fill(dk,'evenodd'); g.restore();   // same two-tone shading as the club
+  if(r>9){
+    const lw=Math.min(r<34?Math.max(r*.028,mix(.75,1.6,clamp((r-14)/20))):Math.max(r*.028,1.6),LW*1.25), rd=.098;
+    g.strokeStyle=ink; g.lineCap='round';
+    for(const d of pits){
+      const n=rot(d); if(n[2]<.1) continue;
+      const lit=n[0]*LIGHT[0]+n[1]*LIGHT[1]+n[2]*LIGHT[2], w=lw*clamp((.62-lit)*1.7,0,1.15);
+      if(w<lw*.2) continue;
+      const px=x+n[0]*r, py=y+n[1]*r; if(px<-r*.2||px>W+r*.2||py<-r*.2||py>H+r*.2) continue;
+      const a=Math.atan2(n[1],n[0]);
+      g.save(); g.translate(px,py); g.rotate(a); g.scale(Math.max(.14,n[2]),1); g.rotate(-a);
+      g.lineWidth=w; g.beginPath(); g.arc(0,0,rd*r,Math.PI-1.05,Math.PI+1.45); g.stroke(); g.restore();
+    }
+  }
+  const ltr=new Path2D();
+  for(const side of sides) for(const gl of side){
+    const P=gl.map(c=>c.map(rot)); if(!P.some(c=>c.some(n=>n[2]>.03))) continue;
+    for(const c of P){c.forEach((n,i)=>{const h=n[2]<0?1/Math.hypot(n[0],n[1]):1, X=x+n[0]*r*h, Y=y+n[1]*r*h; i?ltr.lineTo(X,Y):ltr.moveTo(X,Y)});ltr.closePath()}
+  }
+  g.fillStyle=ink; g.fill(ltr,'evenodd'); brush(ltr,r*.009);
+  const w=Math.min(r*.34,clamp(r*.075,LW*.5,LW*1.35)), q=poly(egg(x,y,r+w*.5,r+w*.5),1);      // fat rim, heavier away from the light
+  q.addPath(poly(egg(x-w*.22,y-w*.2,r-w*.4,r-w*.4),1)); g.fillStyle=ink; g.fill(q,'evenodd');
+}
+
+let LW=6;                                                  // base brush weight in px, set in size()
+
+/* ---------- physics ----------
+   Units are ball radii (21.35 mm) and seconds. World axes: x right, y down, z toward the viewer.
+   0. HIT   a 350 g putter head swings as a pendulum and meets a 46 g ball. Ball speed is 1.6 times head speed;
+            the head keeps only the momentum the ball did not take, about four fifths of its speed.
+   1. SKID  the ball leaves sliding, not turning. Friction slows it and spins it up until they match, at 5/7 speed.
+   2. ROLL  from there it turns by exactly distance / radius, slowing evenly (stimp 10) to nothing at the lip.
+            The path is a banked arc: out wide, then back in, tightening as the ball dies.
+   3. TIP   past the edge it pivots on the rim, lets go when the rim stops pushing back, then falls free. */
+const mul=(A,B)=>A.map((_,i)=>{const c=i%3,q=i-c;return A[q]*B[c]+A[q+1]*B[c+3]+A[q+2]*B[c+6]});
+const turn=(ax,a)=>{const [x,y,z]=norm(ax),c=Math.cos(a),s=Math.sin(a),t=1-c;
+  return [t*x*x+c,t*x*y-s*z,t*x*z+s*y, t*x*y+s*z,t*y*y+c,t*y*z-s*x, t*x*z-s*y,t*y*z+s*x,t*z*z+c]};
+const apply=M=>v=>[M[0]*v[0]+M[1]*v[1]+M[2]*v[2],M[3]*v[0]+M[4]*v[1]+M[5]*v[2],M[6]*v[0]+M[7]*v[1]+M[8]*v[2]];
+const flip=A=>[A[0],A[3],A[6],A[1],A[4],A[7],A[2],A[5],A[8]];                              // transpose
+// One camera for everything: hole, ball, putter and path all go through the same tilt. It opens low, near the
+// ground, and rises to look down into the cup as it pushes in.
+const LOW=17*D, HIGH=32*D, view=a=>{const s=Math.sin(a),c=Math.cos(a);return [1,0,0, 0,c,s, 0,-s,c]};
+let sE=0, cE=1, CAM=view(LOW);
+const tilt=p=>{const a=mix(LOW,HIGH,inOut(k(p,.49,.785)));sE=Math.sin(a);cE=Math.cos(a);CAM=view(a)};
+const CUP=2.53, SHY=.06, STEPS=420;
+const RAD=.02135, GRAV=9.81/RAD, STIMP=.55/RAD, GRIP=.5*GRAV;    // rolling and sliding deceleration, in radii / s^2
+const HEAD=.35, BALL=.0459, SMASH=1.6;       // cup : ball = 4.25in : 1.68in
+const axle=(vx,vz)=>[-vz,0,vx];
+
+const TIP=(()=>{                                            // h: past the edge, y: drop, a: rotation
+  const o=[]; let th=.012,w=.02,t=0; const dt=.01;
+  while(Math.cos(th)>w*w){o.push([Math.sin(th),1-Math.cos(th),th]);w+=5/7*Math.sin(th)*dt;th+=w*dt}
+  let h=Math.sin(th),y=1-Math.cos(th),vh=w*Math.cos(th),vy=w*Math.sin(th),a=th;
+  while(y<3.7){o.push([h,y,a]);vy+=dt;h=Math.min(h+vh*dt,2*CUP-1);y+=vy*dt;a+=w*dt}
+  return o;
+})();
+
+const REACH=1.15;                                           // shadow length per unit of height (the light is about 41 degrees up)
+let path=null, frame0=null;
+function solve(len,sweep,enter){                            // arc length, total turn of heading, heading into the cup
+  const EASE=36, bend=sweep/Math.log((len+EASE)/EASE), d=[Math.cos(enter),0,Math.sin(enter)];
+  const rolled=len/(1+.96*STIMP/GRIP), vr=Math.sqrt(2*STIMP*rolled), v0=vr*7/5, tRoll=vr/STIMP, tSkid=(v0-vr)/GRIP, time=tRoll+tSkid;
+  const far=t=>t<=tRoll?STIMP*t*t/2:rolled+vr*(t-tRoll)+GRIP*(t-tRoll)**2/2;       // distance from rest, looking back in time
+  const rate=t=>t<=tRoll?STIMP*t:vr*(1-(t-tRoll)/tSkid);                            // spin: matches speed once rolling, zero at the hit
+  let x=-d[0]*(CUP+SHY), z=-d[2]*(CUP+SHY), s=0, M=flip(view(HIGH)); const Q=[[x,z]], R=[M], A=[0], dt=time/STEPS;
+  for(let i=1;i<=STEPS;i++){                                // backwards from rest, in equal steps of time
+    const s1=i===STEPS?len:far(i*dt), ds=s1-s, w=rate((i-.5)*dt)*dt, a=enter-bend*Math.log((s+ds/2+EASE)/EASE), c=Math.cos(a), n=Math.sin(a);
+    x-=c*ds; z-=n*ds; s=s1; M=mul(turn(axle(c,n),-w),M); Q.push([x,z]); R.push(M); A.push(w);
+  }
+  const h=enter-sweep;
+  return {Q,R,A,d,v0,time,skid:len-rolled,h:[Math.cos(h),Math.sin(h)],F:mul(flip(R[STEPS]),mul(flip(view(LOW)),turn([0,0,1],-.08)))};   // F: where side B sits so it reads upright at the start
+}
+function plan(){                                            // pick the arc for this screen, then frame all of it
+  path=solve(tall?22:28,-110*D,60*D);                // right to left, then curling in
+  stamp(path.F);
+  tilt(0); let x0=-CUP,x1=CUP,y0=-CUP*sE,y1=CUP*sE;
+  for(const [x,z] of path.Q){const q=1/(1-z*.02),u=x*q,v=(z*sE-cE)*q;x0=Math.min(x0,u-q);x1=Math.max(x1,u+q);y0=Math.min(y0,v-q);y1=Math.max(y1,v+q)}
+  const S=stroke(BEAT.top)-2.45, P=path.Q[STEPS], [hx,hz]=path.h;        // and the putter head at the top of its backswing
+  for(const e of [-2.75,3]) for(const u of [0,1.25]){const q=place({r:1,x:0,y:0},P[0]+hx*S-hz*e,P[1]+hz*S+hx*e,-u);x0=Math.min(x0,q[0]);x1=Math.max(x1,q[0]);y0=Math.min(y0,q[1]);y1=Math.max(y1,q[1])}
+  const L=W*(tall?.035:.055),T=H*.1,B=H*.1, r=Math.min((W-2*L)/(x1-x0),(H-T-B)/(y1-y0),Math.min(W,H)*.14);
+  frame0={r,x:(W-(x0+x1)*r)/2,y:T+(H-T-B)/2-(y0+y1)*r/2};
+}
+const BEAT={back:.13,top:.165,hit:.24,roll:.67,hang:.805,drop:.885};
+function ballAt(p){
+  const {Q,R,A:W_,d}=path;
+  if(p<BEAT.roll){                                          // scroll is time, so the ball really decelerates
+    const n=(1-k(p,BEAT.hit,BEAT.roll))*(Q.length-1), i=Math.min(Q.length-2,Math.floor(n)), f=n-i, a=Q[i], b=Q[i+1];
+    const dx=a[0]-b[0], dz=a[1]-b[1];
+    return {x:mix(a[0],b[0],f),z:mix(a[1],b[1],f),y:0,M:mul(turn(axle(dx,dz),-f*W_[i+1]),R[i]),fall:0};
+  }
+  const creep=inOut(k(p,BEAT.roll,BEAT.hang))*(SHY+TIP[0][2]), q=k(p,BEAT.hang,BEAT.drop)*(TIP.length-1), i=Math.floor(q), f=q-i;
+  const A=TIP[i], B=TIP[Math.min(i+1,TIP.length-1)], T=p<BEAT.hang?[0,0,0]:A.map((v,j)=>mix(v,B[j],f)-TIP[0][j]), s=creep+T[0];
+  return {x:Q[0][0]+d[0]*s,z:Q[0][1]+d[2]*s,y:T[1],M:mul(turn(axle(d[0],d[2]),creep+T[2]),R[0]),fall:k(p,BEAT.hang,BEAT.drop)};
+}
+
+/* ---------- one continuous shot ---------- */
+function camera(p){
+  const m=Math.min(W,H), f=frame0, push=inOut(k(p,.49,.785)), back=inOut(k(p,.785,.85)), pick=(a,b,c)=>mix(mix(a,b,push),c,back);
+  const c={r:pick(f.r,m*.17,m*(tall?.1:.09)),x:pick(f.x,W*.5,W*.5),y:pick(f.y,H*(tall?.64:.69),H*(tall?.385:.405))};
+  return c;
+}
+const place=(c,x,z,y=0)=>{const q=1/(1-z*.02);return [c.x+x*c.r*q,c.y+(z*sE+y*cE)*c.r*q,c.r*q]};
+const ring=(c,x,z,rad,a0=0,a1=TAU)=>[...Array(241)].map((_,i)=>{const a=mix(a0,a1,i/240);return place(c,x+Math.cos(a)*rad,z+Math.sin(a)*rad)});   // a true circle lying on the floor, seen by the camera
+/* ---------- the putter ----------
+   A heel-toe weighted blade with a white face insert, crank hosel and full-shaft offset, drawn to the ball's scale:
+   115 mm heel to toe, 28 mm deep, 25 mm tall, 9.4 mm shaft tip, 34 in long, 70 degree lie, 3 degree loft.
+   Local axes: t toward the target (face at 0), e heel (-) to toe (+), u up. Right-handed. */
+const CIRC2=[...Array(128)].map((_,n)=>[Math.cos(n/128*TAU),Math.sin(n/128*TAU)]);
+const CIRC=[...Array(24)].map((_,n)=>[Math.cos(n/24*TAU),Math.sin(n/24*TAU)]);
+function hull(P){
+  P=P.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]); const H=[], x=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);
+  for(const Q of [P,P.slice().reverse()]){const m=H.length;for(const q of Q){while(H.length>m+1&&x(H[H.length-2],H[H.length-1],q)<=0)H.pop();H.push(q)}H.pop()}
+  return H;
+}
+function stroke(p){                                         // head position along the line, from the same clock as the ball
+  const {time,v0}=path, sec=time/(BEAT.roll-BEAT.hit), Td=(BEAT.hit-BEAT.top)*sec, w=Math.PI/2/Td, V=v0/SMASH, A=V/w;
+  if(p<BEAT.top) return -A*(.92*inOut(k(p,.006,BEAT.back))+.08*out(k(p,BEAT.back-.01,BEAT.top)));     // draw back, then load the last bit
+  if(p<BEAT.hit) return -A*Math.cos(w*(p-BEAT.top)*sec);
+  return V*(1-SMASH*BALL/HEAD)/w*Math.sin(Math.min(Math.PI/2,w*(p-BEAT.hit)*sec));
+}
+function putter(c,p){
+  const away=inOut(k(p,BEAT.hit+.11,BEAT.hit+.27)); if(away>=1) return null;
+  const [hx,hz]=path.h, B=path.Q[path.Q.length-1], x=stroke(p), yaw=x*.4*D+Math.sin(away*Math.PI*.5)*.75;
+  const T=[hx*Math.cos(yaw)+hz*Math.sin(yaw), hz*Math.cos(yaw)-hx*Math.sin(yaw)], E=[-hz*Math.cos(yaw)+hx*Math.sin(yaw), hx*Math.cos(yaw)+hz*Math.sin(yaw)];
+  const s=x-1-away*13, o=-x*x/28, up=.1+x*x/90+away*away*5;      // gentle arc inside the line, a little lift at each end
+  const ox=B[0]+hx*s-hz*o, oz=B[1]+hz*s+hx*o;
+  const at=(t,e,u)=>place(c,ox+T[0]*t+E[0]*e,oz+T[1]*t+E[1]*e,-(u+up));
+  const w=LW*.6, soft=P=>P.flatMap(a=>[...Array(8)].map((_,n)=>[a[0]+Math.cos(n/8*TAU)*.1*a[2],a[1]+Math.sin(n/8*TAU)*.1*a[2]]));   // softened corners
+  const solid=(P,side,top,col)=>{                           // tops and face lit, turned-away sides darker
+    const q=poly(hull(soft(P)),1); brush(q,w*2); g.fillStyle=side; g.fill(q);
+    if(top){g.save();g.clip(q);g.fillStyle=col;g.fill(poly(hull(soft(top)),1));g.restore()} return q};
+  const rod=(P,rad,col,shade)=>{                            // round bar: shade runs down the side away from the light
+    const bar=k=>{const q=new Path2D();for(let i=0;i<P.length-1;i++){const D_=[0,1].flatMap(j=>{const a=at(...P[i+j]);return CIRC.map(v=>[a[0]+v[0]*rad[i+j]*k*a[2],a[1]+v[1]*rad[i+j]*k*a[2]])});q.addPath(poly(hull(D_),1))}return q};
+    const q=bar(1); brush(q,w*2); g.fillStyle=shade; g.fill(q); g.save(); g.clip(q); g.translate(-rad[0]*c.r*.42,0); g.fillStyle=col; g.fill(bar(.8)); g.restore(); return q};
+  // the ball's own shadow, caught by the club while the two are close: a cylinder of shade cut by the face and the top
+  // edge. Its centre drops as the gap opens, so it slides down the face and off the bottom.
+  const b=ballAt(p), dx=b.x-ox, dz=b.z-oz, tb=dx*T[0]+dz*T[1], eb=dx*E[0]+dz*E[1], uc=1-up-tb/REACH, tall_=Math.hypot(1,1/REACH), long=Math.hypot(1,REACH);
+  const caught=tb>0&&uc+tall_>0&&Math.abs(eb)<2.2;
+  const onClub=(clip,edge)=>{ if(!caught) return; const q=new Path2D();
+    if(T[1]>.12) q.addPath(poly(hull(CIRC2.map(v=>at(.02,eb+v[0],uc+v[1]*tall_))),1));
+const back=tb-(1-up-1.15)*REACH; if(T[1]<=.12&&edge!==-1.6&&back-long<-.05) q.addPath(poly(hull(CIRC2.map(v=>[Math.min(-.055,back+v[0]*long),eb+v[1]]).filter(v=>v[0]<-.056||Math.abs(v[1]-eb)<Math.sqrt(Math.max(0,1-((-.055-back)/long)**2))).map(v=>at(v[0],v[1],1.15))),1));      // the part that clears the top edge
+    if(edge!==undefined&&T[1]<=.12) {const a=at(0,edge,uc);q.addPath(poly(hull(CIRC2.map(v=>[a[0]+v[0]*.34*a[2],a[1]+v[1]*tall_*.94*a[2]])),1))}      // seen edge-on, it wraps round the near end
+    g.save(); g.clip(clip); g.fillStyle='rgba(74,62,42,.26)'; g.fill(q); g.restore()};
+  const FACE=[[-2.5,.3],[-2.38,.92],[-2.05,1.1],[2.35,1.18],[2.7,1.0],[2.86,.42],[2.72,.05],[-2.35,.02]];
+  return {over:T[1]<=.12,
+    shadow(q){                                              // every part of the club, thrown straight back from the face onto the floor
+      const sh=(t,e,u)=>{const X=ox+T[0]*t+E[0]*e, Z=oz+T[1]*t+E[1]*e, h=Math.max(0,u+up);return place(c,X-hx*REACH*h,Z-hz*REACH*h)};
+      const add=(q,P)=>q.addPath(poly(hull(P),1)), round=P=>P.flatMap(a=>CIRC.map(v=>[a[0]+v[0]*.13*a[2],a[1]+v[1]*.1*a[2]])), dot=(t,e,u,rad)=>{const a=sh(t,e,u);return CIRC.map(v=>[a[0]+v[0]*rad*a[2],a[1]+v[1]*rad*a[2]*.72])};
+      const box=(P,u0,u1)=>P.flatMap(([t,e])=>[sh(t,e,u0),sh(t,e,u1)]);
+      add(q,round(box([[-.4,-2.4],[-.4,2.75],[-1.1,2.72],[-1.32,2.35],[-1.36,0],[-1.32,-2.0],[-1.1,-2.36]],0,.4)));
+      add(q,round(box([[-.35,1.78],[-.35,2.78],[-1.15,1.9],[-1.15,2.65]],0,.7))); add(q,round(box([[-.35,-2.42],[-.35,-1.5],[-1.15,-2.34],[-1.15,-1.6]],0,.7)));
+      add(q,round(FACE.flatMap(([e,u])=>[sh(0,e,u),sh(-.4,e,u)])));
+      const N=[[-.2,-1.5,1.0],[-.2,-1.56,1.75],...[...Array(9)].map((_,i)=>[.22,-1.72-.342*7.6*i/8,2.2+.94*7.6*i/8])], R=[.25,.25,...[...Array(9)].map((_,i)=>.01+.22*(1-(i/8)**2.2))];
+      for(let i=0;i<10;i++) add(q,[...dot(...N[i],R[i]),...dot(...N[i+1],R[i+1])]);
+    },
+    head(){
+      const slab=(P,u0,u1)=>P.flatMap(([t,e])=>[at(t,e,u0),at(t,e,u1)]);
+      const FL=[[-.4,-2.4],[-.4,2.75],[-1.1,2.72],[-1.32,2.35],[-1.36,0],[-1.32,-2.0],[-1.1,-2.36]]; solid(slab(FL,0,.4),DEEP,FL.map(([t,e])=>at(t,e,.4)),DARK);           // cavity floor and flange
+      brush(poly([at(-.5,0,.4),at(-1.28,0,.4)]),w*1.15);                                                                    // sight line
+      for(const [a,b] of [[1.78,2.78],[-2.42,-1.5]]){const t=[at(-.35,a,.86),at(-.35,b,.82),at(-1.1,a+.1,.6),at(-1.1,b-.14,.58)];solid([at(-.35,a,0),at(-.35,b,0),at(-1.18,a+.08,0),at(-1.18,b-.1,0),...t],SIDE,t,STEEL)}   // toe and heel weights
+      const blade=solid(FACE.flatMap(([e,u])=>[at(-u*.05,e,u),at(-.4,e,u)]),T[1]>.02?STEEL:SIDE,FACE.slice(1,5).flatMap(([e,u])=>[at(-u*.05,e,u),at(-.4,e,u)]),LIT);                                                      // blade
+      if(T[1]>.02){const q=poly(hull([[-1.55,.2],[-1.68,.55],[-1.55,.92],[1.75,.97],[1.9,.58],[1.75,.2]].map(([e,u])=>at(.01-u*.05,e,u))),1);g.fillStyle='#FBF9F3';g.fill(q);brush(q,w*.8)}      // white insert
+      onClub(blade,-2.45);
+    },
+    shaft(){
+      const L=(n)=>[.22,-1.72-.342*n,2.2+.94*n];
+      const neck=rod([[-.2,-1.5,1.0],[-.2,-1.56,1.75],[.22,-1.72,2.2],L(.9)],[.25,.25,.25,.25],STEEL,SIDE);                                  // crank hosel
+      if(T[1]<=.12) onClub(neck,-1.6);
+      rod([L(.9),L(29)],[.21,.31],'#FBF9F3','#D5CFC1'); rod([L(28.5),L(39)],[.5,.62],ink,ink);                                                 // steel shaft, grip
+    }};
+}
+/* ---------- feedback: things you feel more than see ---------- */
+const SUNK=.8845, CLUNK=.95;                                // the ball reaches the bottom here; the hole's answer lasts this many seconds
+let plop=1;                                                // 0 to 1 through that answer, on real time
+let jolt={t:1,x:0,y:0,go:0};                              // set off by contact, runs on real time, then gone
+function flick(x0,y0,x1,y1,w){                              // one fat, soft-ended dab of the brush
+  const dx=x1-x0, dy=y1-y0, l=Math.hypot(dx,dy); if(l<2||w<.4) return; const nx=-dy/l, ny=dx/l, A=[], B=[];
+  for(let i=0;i<=14;i++){const t=i/14,h=w/2*(.12+.88*Math.sin(Math.PI*Math.pow(t,.7)));A.push([x0+dx*t+nx*h,y0+dy*t+ny*h]);B.push([x0+dx*t-nx*h,y0+dy*t-ny*h])}
+  g.fillStyle=ink; g.fill(poly([...A,...B.reverse()],1));
+}
+function streaks(c,p){                                      // wake of the head: light going back, heavy coming through
+  const B=path.Q[path.Q.length-1], [hx,hz]=path.h, x=stroke(p), v=(stroke(p+.004)-stroke(p-.004))/.008;
+  const pt=(s,e)=>place(c,B[0]+hx*s-hz*e,B[1]+hz*s+hx*e,-.35), wake=clamp(Math.abs(v)/95)*(p<BEAT.top?jolt.go:1);          // jolt.go: is anything moving right now?
+  if(p<BEAT.top) for(const [e,n] of [[-1.6,.8],[2,1]]){const a=pt(x-.55,e), b=pt(x-.55+Math.min(-x*.72,2.7)*n*clamp(wake*2.4),e);flick(b[0],b[1],a[0],a[1],LW*.55*clamp(wake*2.4))}
+  else if(p<BEAT.hit+.03){const f=1-k(p,BEAT.hit,BEAT.hit+.03);for(const [e,n] of [[-1.5,.8],[.3,1],[2,.8]]){const a=pt(x-2.7,e), b=pt(x-2.7-2*n*wake*f,e);flick(b[0],b[1],a[0],a[1],LW*.65*wake*f)}}
+}
+function burst(c){                                          // contact: short ink rays and one ring on the floor
+  if(jolt.t>=1) return; const t=jolt.t, e=out(t), B=path.Q[path.Q.length-1], [hx,hz]=path.h;
+  const [x,y,r]=place(c,B[0]-hx,B[1]-hz,-1);
+  for(let i=0;i<7;i++){const a=i/7*TAU+.35, n=[1,.7][i%2], r0=r*(1.4+.55*e), l=r*.42*n*(1-t)**.8; flick(x+Math.cos(a)*r0,y+Math.sin(a)*r0*.92,x+Math.cos(a)*(r0+l),y+Math.sin(a)*(r0+l)*.92,LW*.85*n*(1-t)**.6)}
+  brush(poly(ring(c,B[0]-hx,B[1]-hz,mix(1.2,2.6,e)),1),LW*.42*(1-t)**1.5);
+}
+function knock(c,b,sec,mouth){                              // the ball comes up off the bottom, twice, just far enough to be seen
+  const hop=(a,l,h)=>{const q=(sec-a)/l; return q>0&&q<1?h*4*q*(1-q):0}, up=hop(0,.34,1.75)+hop(.34,.2,.62); if(up<=.02) return;
+  const [x,y,r]=place(c,b.x,b.z,3.55-up); g.save(); g.clip(mouth); ball(x,y,r,apply(mul(CAM,mul(turn(axle(path.d[0],path.d[2]),sec*3.2),b.M)))); g.restore();
+}
+function clunk(c){                                          // the same short ink rays as the strike, thrown off the rim, and a few crumbs of turf hopping out
+  const t=plop, e=out(t), far_=tall?.72:1, at=(a,q,h=0)=>place(c,Math.cos(a)*CUP*q,Math.sin(a)*CUP*q,-h);
+  const ray=clamp(t/.72), er=out(ray); if(ray<1) for(let i=0;i<13;i++){const a=i/13*TAU+.18, n=[1,.62,.8][i%3], q0=1.17+.4*far_*er, a0=at(a,q0), a1=at(a,q0+.36*n*far_*(1-ray)**.7); flick(a0[0],a0[1],a1[0],a1[1],LW*1.35*n**.5*(1-ray)**.55)}
+  for(const [a,d,h,z] of [[-2.55,.62,1.5,1],[-1.75,.4,2.1,.75],[-.95,.55,1.7,.9],[-.3,.7,1.1,.7],[2.9,.5,1.2,.8],[.45,.42,.9,.6]]){const u=clamp(t*1.25/(.7+.3*h/2.1)); if(u>=1) continue; const [x,y]=at(a,1.04+d*far_*u,h*far_*4*u*(1-u)), q=LW*.62*z*(1-u*.35), o=a*3+u*7; g.fillStyle=ink; g.fill(poly([0,1,2,3,4].map(i=>[x+Math.cos(o+i*TAU/5)*q*(i%2?1:1.35),y+Math.sin(o+i*TAU/5)*q]),1))}
+}
+function chase(c,p,r){                                      // speed marks behind the ball while it is quick
+  const t=k(p,BEAT.hit+.006,BEAT.hit+.19); if(t<=0||t>=1||jolt.go<.02) return;
+  const at=q=>{const b=ballAt(Math.max(BEAT.hit,q));return place(c,b.x,b.z,-1)}, a=at(p-.012), b=at(p-.012-.05*(1-t)), dx=a[0]-b[0], dy=a[1]-b[1], l=Math.hypot(dx,dy)||1;
+  for(const [o,n] of [[-.5,.8],[.5,1]]){const px=-dy/l*o*r-dx/l*r*1.05, py=dx/l*o*r-dy/l*r*1.05;flick(a[0]+px-dx*n,a[1]+py-dy*n,a[0]+px,a[1]+py,LW*.7*(1-t)*jolt.go)}
+}
+const GLOW=[-.9956,-.0934];                                // where the hole's light comes from; shadows by the putter face fall straight back from its face instead
+const sun=b=>{const t=clamp(1.25-(Math.hypot(b.x,b.z)-CUP)/9), x=mix(path.h[0],GLOW[0],t), z=mix(path.h[1],GLOW[1],t), l=Math.hypot(x,z);return [x/l,z/l]};
+const spread=b=>1+.32*clamp(1-(Math.hypot(b.x,b.z)-CUP)/4);             // the shadow loosens a touch as the ball nears the cup
+function cup(c,b){                                            // looking down into it: a band of soil, then the liner set an inch deep, lit from the same side as the club
+  const [lx,lz]=[-GLOW[0],-GLOW[1]], LIP=1.19, FAR=[...Array(129)].map((_,i)=>Math.PI*(.96+1.08*i/128)), at=(a,d)=>place(c,Math.cos(a)*CUP,Math.sin(a)*CUP,d);
+  const reach=a=>Math.max(0,2*CUP*(Math.cos(a)*lx+Math.sin(a)*lz)/REACH);        // how far down the light gets before the near rim cuts it off
+  const wall=(d0,d1)=>poly([...FAR.map(a=>at(a,d0)),...FAR.map(a=>at(a,Math.max(d0,d1(a)))).reverse()],1);
+  g.save(); g.clip(poly(ring(c,0,0,CUP),1));
+  g.fillStyle='#2b261e'; g.fill(wall(0,()=>LIP)); g.fillStyle='#1e1a14'; g.fill(wall(LIP,()=>9));
+  const lit=wall(0,reach); g.fillStyle='#6f6655'; g.fill(lit); g.save(); g.clip(wall(LIP,()=>9)); g.fillStyle=STEEL; g.fill(lit); g.restore();
+  // the ball's shadow carries on over the rim and down the lit wall: where a ray from the wall back to the light meets the ball
+  if(b.fall<1){
+    const n=Math.hypot(1,REACH), u=[lx*REACH/n,lz*REACH/n,1/n], top=[], low=[];
+    const hit=a=>{                                          // [near, far] depth of the shadow on the wall at this angle
+      const w=[Math.cos(a)*CUP-b.x,Math.sin(a)*CUP-b.z,1-b.y], wu=w[0]*u[0]+w[1]*u[1]+w[2]*u[2], A=1-u[2]*u[2], B=w[2]-wu*u[2], C=w[0]*w[0]+w[1]*w[1]+w[2]*w[2]-wu*wu-spread(b)**2, D_=B*B-A*C;
+      if(D_<0) return null; const q=Math.sqrt(D_), o=[(-B-q)/A,(-B+q)/A]; return o[1]>0&&wu+u[2]*(o[0]+o[1])/2>0?o:null};
+    const add=a=>{const o=hit(a); if(o){top.push(at(a,Math.max(0,o[0])));low.push(at(a,o[1]))}};
+    const edge=(on,off)=>{for(let i=0;i<22;i++){const m=(on+off)/2; hit(m)?on=m:off=m} return on};       // where it just stops touching, so the end is round
+    for(let i=0;i<FAR.length;i++){const a=FAR[i], h=!!hit(a), was=i>0&&!!hit(FAR[i-1]); if(i>0&&h!==was){const e=h?edge(a,FAR[i-1]):edge(FAR[i-1],a), s=h?[e,mix(e,a,.02),mix(e,a,.1),mix(e,a,.35)]:[mix(e,FAR[i-1],.35),mix(e,FAR[i-1],.1),mix(e,FAR[i-1],.02),e]; s.forEach(add)} add(a)}
+    if(top.length>1){const dark=poly([...top,...low.reverse()],1); g.fillStyle='#2b261e'; g.fill(dark); g.save(); g.clip(wall(LIP,()=>9)); g.fillStyle='#1e1a14'; g.fill(dark); g.restore()}
+  }
+  brush(poly(FAR.map(a=>at(a,LIP))),LW*.55);
+  g.restore();
+}
+function shot(p){
+  tilt(p); const c=camera(p), b=ballAt(p);
+  const mouth=poly(ring(c,0,0,CUP),1), hit_=plop<1&&b.fall>=1, sec=plop*CLUNK, w_=hit_?Math.exp(-sec*6.2)*Math.sin(sec*27):0, fat=hit_?1+1.5*Math.exp(-sec*8):1;
+  g.save(); if(hit_){g.translate(c.x,c.y+LW*1.5*w_); g.scale(1+.1*w_,1+.15*w_); g.translate(-c.x,-c.y)}      // the rim gives, springs back and settles
+  g.fillStyle=ink; g.fill(mouth); cup(c,b); if(hit_) knock(c,b,sec,mouth); brush(mouth,LW*.9*fat); g.restore();
+  const club=putter(c,p);
+  if(b.fall<1){
+    const [x,y,r]=place(c,b.x,b.z,b.y-1);
+    const up=clamp(1-b.y*2.4), el=Math.hypot(1,REACH), [ux,uz]=sun(b), shade=new Path2D(), off=new Path2D();
+    if(club) club.shadow(shade);
+    if(up>0) shade.addPath(poly(hull(CIRC2.map(([v0,v1])=>{const m=spread(b)*up,e=v0*el*m,f=v1*m;return place(c,b.x-ux*REACH*up+ux*e-uz*f,b.z-uz*REACH*up+uz*e+ux*f)})),1));   // a sphere throws an ellipse
+    g.save(); off.rect(-9,-9,W+18,H+18); off.addPath(poly(ring(c,0,0,CUP),1)); g.clip(off,'evenodd'); g.fillStyle=SHADOW; g.fill(shade);
+    if(up>0){g.fillStyle=DEEP; g.fill(poly(CIRC2.map(v=>place(c,b.x-ux*.16*up+v[0]*.5*up,b.z-uz*.16*up+v[1]*.5*up)),1))}      // darkest right where it touches the ground
+    g.restore(); brush(mouth,LW*.9);       // one flat shape, never across the hole
+    if(club) streaks(c,p);
+    burst(c); chase(c,p,r); const over=club&&club.over; if(club&&!over) club.head();
+    g.save();
+    if(b.fall>0){const q=poly(ring(c,0,0,CUP),1);q.rect(-9,-9,W+18,c.y+9);g.clip(q)}  // sinks behind the front rim
+    const sq=p>=BEAT.hit?0.065*(1-k(p,BEAT.hit,BEAT.hit+.012))-.02*Math.sin(Math.PI*k(p,BEAT.hit+.008,BEAT.hit+.04)):0;       // flattens on the face, springs long, settles
+    if(sq){const [hx,hz]=path.h, a=Math.atan2(hz*sE,hx);g.translate(x,y);g.rotate(a);g.translate(-sq*r,0);g.scale(1-sq,1+sq*.55);g.rotate(-a);g.translate(-x,-y)}
+    ball(x,y,r,apply(mul(CAM,b.M)));
+    g.restore(); if(over) club.head();
+    if(b.fall>.3) brush(poly(ring(c,0,0,CUP,.02,Math.PI-.02)),LW*.9);              // keep the rim in front of it
+  }
+  if(club) club.shaft();                                    // hosel and shaft stand nearer to us than the ball
+  if(hit_) clunk(c);
+}
+
+/* ---------- draw ---------- */
+function draw(p){
+  wash(PAPER); ink=INK; paper=PAPER;
+  g.save(); g.translate(jolt.x,jolt.y); shot(Math.min(p,1)); g.restore();
+  const o=1-k(p,.002,.03); $('open').style.opacity=o; $('open').style.visibility=o?'visible':'hidden';
+}
+
+
+/* ---------- scroll -> damped progress -> frame ----------
+   Scrolling draws the putter back and loads it. Past the top the stroke lets go and plays at close to real speed through
+   contact, however slowly or quickly the page is scrolled; after that the scroll has the ball again. */
+const LOAD={back:.15,top:.185}, FREE=BEAT.hit+.1;            // no scroll position rests between BEAT.top and FREE
+let goal=0, now=0, last=0, live=false, stop=0, struck=-1e9, sunk=-1e9;
+const toBeat=q=>calm.matches?q:q<LOAD.back?q/LOAD.back*BEAT.back:q<LOAD.top?mix(BEAT.back,BEAT.top,k(q,LOAD.back,LOAD.top)):mix(FREE,.955,k(q,LOAD.top,1));
+const read=()=>{const all=Math.max(1,$('track').offsetHeight-innerHeight); goal=toBeat(clamp(scrollY/all))};
+function tick(ts){
+  const dt=clamp((ts-last)/1000||.016,0,.05), was=now; last=ts;
+  if(calm.matches) now=goal;
+  else if(ts>=stop){
+    let d=(goal-now)*(1-Math.exp(-dt*10));
+    if(d>0&&now<FREE){const real=.82*dt*(BEAT.roll-BEAT.hit)/path.time; d=now>=BEAT.top-.002&&now<BEAT.hit?real:Math.min(d,real)}     // real time through the strike
+    now+=d; if(Math.abs(goal-now)<.00008) now=goal;
+    if(was<BEAT.hit&&now>=BEAT.hit){                        // contact: freeze for a beat, kick, tick
+      now=BEAT.hit; stop=ts+45; struck=ts; try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}
+    }
+  }
+  if(!calm.matches&&was<SUNK&&now>=SUNK){sunk=ts; try{navigator.vibrate&&navigator.vibrate(14)}catch(e){}} else if(now<SUNK) sunk=-1e9;
+  plop=calm.matches?1:clamp((ts-sunk)/1000/CLUNK); const thud=plop<1?Math.exp(-plop*9)*Math.sin(plop*34)*LW*.5:0;
+  const t=clamp((ts-struck)/460), a=calm.matches?0:Math.exp(-t*7)*(1-t), s=(ts-struck)/1000;
+  jolt={t:calm.matches?1:t,x:a*LW*.5*Math.cos(s*60)*path.h[0],y:a*LW*.2*Math.sin(s*74)+thud,go:calm.matches?0:mix(jolt.go,clamp(Math.abs(now-was)/dt/.22),.35)};
+  if(now===goal&&jolt.go<.03) jolt.go=0;
+  draw(now);
+  if(now!==goal||t<1||plop<1||jolt.go) requestAnimationFrame(tick); else live=false;
+}
+const wake=()=>{read();if(!live){live=true;last=performance.now();requestAnimationFrame(tick)}};
+/* ---------- the runner ----------
+   A track laid on the same floor as the green, winding down behind the page, and someone running it. The body is solid:
+   spheres joined into limbs, seen by the same camera, so it turns with the bends. Scroll moves it along the track, the
+   distance covered drives the stride, and it comes to a stand when the page is still. */
+{
+  const lane=$('lane'), cv=$('runner'), box=$('track2'), under=$('under'), S_=Math.sin(HIGH), C_=Math.cos(HIGH), rad=Math.PI/180;
+  const intro=under.querySelector('.intro'), GO=()=>intro.getBoundingClientRect().bottom-under.getBoundingClientRect().top-innerHeight*.74;      // the start: the whole introduction is up on screen
+  let P=[], tot=0, sS=0, sF=1, Hh=120, Ww=0, sNow=null, vel=0, pace=0, face=null, phase=0, run=0, air=0, tired=0, odd=0, hr=64, lookY=0, lookV=0, lookP=0, turning=false, look=0, gw=0, hw=0, dip=0, tap={t:0,end:false}, mode='', hat={z:0,zv:0,p:-.02,pv:0,r:.05,rv:0,y:0,yv:0,u:null,uv:0,lv:0,fv:0}, thump=0, mps=0, lastT=0, on=false, prev='';
+  const d=(L,close)=>'M'+L.map(a=>a[0].toFixed(1)+' '+a[1].toFixed(1)).join('L')+(close?'Z':'');
+  /* a running track: a ribbon with some thickness, a line at each edge and two between the lanes */
+  function path_(L,wide,slim){
+    const side=o=>L.map(p=>[p.x-p.tz*o,(p.z+p.tx*o)*S_]), rib=d([...side(-wide/2),...side(wide/2).reverse()],1), e=wide/2;
+    return `<path d="${rib}" transform="translate(0 ${slim?7:11})" fill="#2b261e"/><path d="${rib}" fill="#1e1b16" stroke="#12110f" stroke-width="3"/>`+[-e+5,-e/3,e/3,e-5].map((o,i)=>`<path d="${d(side(o))}" fill="none" stroke="${i%3?'#383228':'#4a4336'}" stroke-width="${i%3?2.2:3.2}"/>`).join('') }
+  let laid=0, laidW=0;      // the ground is drawn once, well past the foot of the page; opening a row only moves the finish
+  function pave(){
+    const w=under.clientWidth, h=under.clientHeight; if(!w||(w+'x'+h)===prev) return; prev=w+'x'+h; Ww=w;
+    const slim=w<700, ib=intro.getBoundingClientRect(), ut=under.getBoundingClientRect().top, y0=slim?ib.bottom-ut+40:ib.top-ut+parseFloat(getComputedStyle(intro).paddingTop)+34, lam=slim?860:1240, A=Math.min(w*(slim?.34:.355),600), wide=slim?84:150; Hh=slim?92:136;
+    const X=y=>w/2+Math.cos((y-y0)/lam*TAU)*(A+(w*.5+wide-A)*Math.exp(-(y-y0)/(slim?90:150)));
+    if(w!==laidW||y0!==laid.y0||h+80>laid.h){ laidW=w; laid={y0,h:h+1800}; P=[]; tot=0; for(let y=y0-40;y<=laid.h;y+=6){const x=X(Math.max(y,y0-40)), z=y/S_, q=P[P.length-1]; if(q) tot+=Math.hypot(x-q.x,z-q.z); P.push({x,y,z,s:tot})}
+      for(let i=0;i<P.length;i++){const a=P[Math.max(0,i-1)], b=P[Math.min(P.length-1,i+1)], l=Math.hypot(b.x-a.x,b.z-a.z); P[i].tx=(b.x-a.x)/l; P[i].tz=(b.z-a.z)/l}
+      lane.setAttribute('width',w); lane.setAttribute('height',laid.h); lane.innerHTML=path_(P,wide,slim)+'<g></g>';
+      const px=Math.round(Hh*2), dp=Math.min(2,devicePixelRatio||1); cv.width=cv.height=Math.round(px*dp); cv.style.width=cv.style.height=px+'px' }
+    { const band=(f,n,rows,q,test)=>{let c=''; for(let a=0;a<n;a++) for(let b_=0;b_<rows;b_++) if(test(a,b_)) c+=d([[a,b_],[a+1,b_],[a+1,b_+1],[a,b_+1]].map(([o,l])=>{const O=(o/n-.5)*(wide-10), Lg=(l-rows/2)*q; return [f.x-f.tz*O+f.tx*Lg,(f.z+f.tx*O+f.tz*Lg)*S_]}),1); return c};
+      const st=P.findIndex(p=>p.x<=w*(slim?.8:.85)), fi=clamp(Math.round((h-innerHeight*.44-(slim?26:36)-P[0].y)/6),st+4,P.length-1), n=slim?6:10; sS=P[st].s; sF=P[fi].s;
+      lane.lastChild.innerHTML=`<path id="ln-s" class="ln" d="${band(P[st],1,1,slim?11:17,()=>1)}"/><path id="ln-f" class="ln" d="${band(P[fi],n,2,wide/n,(a,b_)=>(a+b_)%2)}"/>` }
+  }
+  const at=s=>{let a=0,b=P.length-1; while(b-a>1){const m=a+b>>1; P[m].s<=s?a=m:b=m} const p=P[a],q=P[b],f=clamp((s-p.s)/(q.s-p.s||1)); return {x:mix(p.x,q.x,f),y:mix(p.y,q.y,f),a:Math.atan2(mix(p.tz,q.tz,f),mix(p.tx,q.tx,f))}};
+  const goalS=()=>{const rel=-under.getBoundingClientRect().top, from=GO(), far=innerHeight*.56, e=calm.matches?inOut(k(rel,from,from+innerHeight*.6)):1; if(rel<=from) return 0;
+    const y=rel+mix(Math.min(far,P[0].y-from),far,e), i=clamp(Math.round((y-P[0].y)/6),0,P.length-1); return P[i].s};
+  /* a running gait: thigh, knee and ankle angles through one stride, from foot strike */
+  const KEY=[[0,28,18,-8],[.08,23,32,9],[.19,9,36,26],[.29,-9,29,13],[.38,-25,18,-22],[.44,-21,46,-28],[.5,-7,84,-24],[.58,15,110,-14],[.68,37,112,-4],[.78,50,92,2],[.87,52,64,3],[.94,42,34,-1]];     // strike under the body, knees level as the other foot lands, high heel, driving knee
+  const NK=KEY.length, keyed=u=>{                            // one closed cubic through the keys: no change of speed at any of them
+    u-=Math.floor(u); let i=0; while(i<NK-1&&KEY[i+1][0]<=u) i++;
+    const K_=n=>{const w=Math.floor(n/NK), a=KEY[n-w*NK]; return [a[0]+w,a[1],a[2],a[3]]}, a=K_(i-1), b=K_(i), c=K_(i+1), e=K_(i+2), h=c[0]-b[0], f=(u-b[0])/h, f2=f*f, f3=f2*f;
+    return [1,2,3].map(j=>{const m0=(c[j]-a[j])/(c[0]-a[0])*h, m1=(e[j]-b[j])/(e[0]-b[0])*h; return ((2*f3-3*f2+1)*b[j]+(f3-2*f2+f)*m0+(3*f2-2*f3)*c[j]+(f3-f2)*m1)*rad})};
+  const DOWN=.31, gait=(()=>{                              // each joint as five harmonics, so nothing in the leg ever changes speed abruptly; a foot is down for 31% of the stride
+    const n=96, V=[...Array(n)].map((_,i)=>{const u=i/n; return keyed(u<DOWN?u/DOWN*.38:.38+(u-DOWN)/(1-DOWN)*.62)}), C=[0,1,2].map(j=>[0,1,2,3,4,5].map(q=>{let a=0,b=0; V.forEach((v,i)=>{a+=v[j]*Math.cos(q*i/n*TAU);b+=v[j]*Math.sin(q*i/n*TAU)}); return [a*(q?2:1)/n,b*2/n]}));
+    return u=>C.map(c=>c.reduce((s_,[a,b],q)=>s_+a*Math.cos(q*u*TAU)+b*Math.sin(q*u*TAU),0))})();
+  const THIGH=.247, SHANK=.243, STRIDE=(()=>{const x=u=>{const [h,k_]=gait(u);return Math.sin(h)*THIGH+Math.sin(h-k_)*SHANK};return (x(0)-x(DOWN))/DOWN})();
+  const foot=(h,k_,an)=>{const sh=h-k_, ft=sh+an, ax=Math.sin(h)*THIGH+Math.sin(sh)*SHANK, au=-Math.cos(h)*THIGH-Math.cos(sh)*SHANK; return Math.min(au-Math.sin(ft)*.03-Math.cos(ft)*.03-.02,au+Math.sin(ft)*.105-Math.cos(ft)*.034-.016)};
+  const BOB=(()=>{                                         // hip height through a step: carried by the planted leg, thrown through the air, then rounded to two harmonics
+    const n=60, H_=[], top=-foot(...gait(DOWN)), land=-foot(...gait(0)); for(let i=0;i<n;i++){const u=i/n; const e=(u-DOWN*2)/(1-DOWN*2); H_.push(e<0?-foot(...gait(u/2)):mix(top,land,e)+.034*4*e*(1-e))}
+    const c=[0,1,2].map(q=>[H_.reduce((a,v,i)=>a+v*Math.cos(q*i/n*TAU),0)*(q?2:1)/n,H_.reduce((a,v,i)=>a+v*Math.sin(q*i/n*TAU),0)*2/n]); return ph=>c.reduce((a,[x,y],q)=>a+x*Math.cos(q*ph*2*TAU)+y*Math.sin(q*ph*2*TAU),0)})();
+  function pose(ph,m,b=0,tired=0){                         // b: breath in the chest, 0 empty to 1 full; tired: how hard the last run was                                       // joints in body space: f forward, r right, u up (standing height 1)
+    const J={}, leg=(n,sg,u)=>{let [h,k_,an]=gait(u); h=mix(sg*2*rad,h,m); k_=mix(4*rad,k_,m); an=mix(2*rad,an,m); const sh=h-k_, ft=sh+an-(m*.0), hip=[sg*Math.cos((ph-.9)*TAU)*.016*m,sg*.046,0], kn=[hip[0]+Math.sin(h)*THIGH,hip[1]-sg*.006,-Math.cos(h)*THIGH], ak=[kn[0]+Math.sin(sh)*SHANK,kn[1]-sg*.012*m,kn[2]-Math.cos(sh)*SHANK];
+      const F=[Math.cos(ft),Math.sin(ft)], hl=[ak[0]-F[0]*.03+F[1]*.03,ak[1],ak[2]-F[1]*.03-F[0]*.03], to=[ak[0]+F[0]*.105+F[1]*.034,ak[1]+sg*.004,ak[2]+F[1]*.105-F[0]*.034]; J[n]={hip,kn,ak,hl,to,sh}; return Math.min(hl[2]-.02,to[2]-.016)};
+    const low=Math.min(leg('R',1,ph),leg('L',-1,ph+.5)), A_=-low-.012*m, B_=mix(-low,BOB(ph),m*m*(3-2*m)), up=(A_+B_+Math.sqrt((A_-B_)**2+.00012*m))/2;
+    for(const n of ['R','L']) for(const q of ['hip','kn','ak','hl','to']) J[n][q]=[J[n][q][0],J[n][q][1],J[n][q][2]+up];
+    const slump=tired*(1-m), up_=b*.036, lean=(mix(1,7.5,m)+slump*9-b*3.4*(1-m*.6))*rad, tw=-Math.cos((ph-.37)*TAU)*.15*m, sp=(f,r_,u)=>[f*Math.cos(lean)+u*Math.sin(lean),r_,up+u*Math.cos(lean)-f*Math.sin(lean)];
+    J.sp=sp; J.up=up; J.waist=sp(0,0,.07); J.chest=sp(.008,0,.205); J.neck=sp(.004,0,.315+up_); J.head=sp(.022,0,.392+up_); J.lift=up_; J.nod=slump*.012;
+    const arm=(n,sg)=>{const sw=sg*Math.cos((ph-.37)*TAU), lag=sg*Math.cos((ph-.43)*TAU), a=mix(-2-slump*5,-17+sw*28,m)*rad, el=mix(12+slump*16+b*4,90+lag*7,m)*rad, out=mix(.012+b*.02,.026-sw*.010,m), sh=sp(-tw*sg*.08,sg*(.104+b*.009),.272+up_*1.15); let e=[sh[0]+Math.sin(a)*.158,sh[1]+sg*out,sh[2]-Math.cos(a)*.158], w_=[e[0]+Math.sin(a+el)*.136,e[1]-sg*mix(.004,.034+lag*.022,m),e[2]-Math.cos(a+el)*.136];
+      if(gw&&n==='R'){const bone=(o,q,t,k)=>{const d=[0,1,2].map(i=>mix(q[i]-o[i],t[i]*k,gw)), l=Math.hypot(...d); return o.map((v,i)=>v+d[i]/l*k)}, w0=e.map((v,i)=>w_[i]-v), e1=bone(sh,e,[.60,.30,-.74-.1*hw],.158); w_=bone(e1,e1.map((v,i)=>v+w0[i]),[.36+.12*hw,-.78,.51-.27*hw],.137); e=e1}      // glance at the watch: elbow forward, wrist up across the chest
+      if(hw&&n==='L'){                                        // the other hand reaches over and presses the button
+        const q=J.aR, P_=q.w.map((v,i)=>mix(q.e[i],v,.84)+[-.012,-.006,.022][i]+[-.02,-.03,.055][i]*(1-dip)), A=.158, B=.136, v=P_.map((x,i)=>x-sh[i]), d=Math.min(Math.hypot(...v),A+B-.002), u_=v.map(x=>x/Math.hypot(...v)), a_=(A*A-B*B+d*d)/(2*d), hh=Math.sqrt(Math.max(0,A*A-a_*a_)), pole=[-.1,-.75,-.65], dt_=pole[0]*u_[0]+pole[1]*u_[1]+pole[2]*u_[2], pp=pole.map((x,i)=>x-u_[i]*dt_), pl=Math.hypot(...pp), eT=sh.map((x,i)=>x+u_[i]*a_+pp[i]/pl*hh), wT=sh.map((x,i)=>x+u_[i]*d);
+        const lay=(o,q0,q1,l)=>{const c=[0,1,2].map(i=>mix(q0[i],q1[i],hw)), m_=Math.hypot(...c); return o.map((x,i)=>x+c[i]/m_*l)}, w0=e.map((x,i)=>w_[i]-x), e1=lay(sh,e.map((x,i)=>x-sh[i]),eT.map((x,i)=>x-sh[i]),A); w_=lay(e1,w0,wT.map((x,i)=>x-eT[i]),B); e=e1 }
+      J['a'+n]={sh,e,w:w_,side:sp(.004,sg*.104,.1375)}};
+    arm('R',1); arm('L',-1); return J;
+  }
+  function paint(ang,ph,m,b=0,tired=0){
+    const J=pose(ph,m,b,tired), sp0=J.sp, L_=J.lift, big=1+b*.2, N_=J.nod, G=g, c=cv.width/2, z=cv.width/2, U=z/1.0*.94, ca=Math.cos(ang), sa=Math.sin(ang);      // U: px per body height
+    const pr=q=>{const X=q[0]*ca-q[1]*sa, Z=q[0]*sa+q[1]*ca; return [c+X*U,cv.height*.86+(Z*S_-q[2]*C_)*U,Z*C_+q[2]*S_]};
+    g=cv.getContext('2d'); g.setTransform(1,0,0,1,0,0); g.clearRect(0,0,cv.width,cv.height); g.lineCap=g.lineJoin='round';
+    const lw=U*.021, blob=L=>hull(L.flatMap(([q,r_])=>{const a=pr(q);return CIRC.map(v=>[a[0]+v[0]*r_*U,a[1]+v[1]*r_*U])}));
+    const chain=(L,col,sh)=>({q:L.slice(1).map((b,i)=>poly(blob([L[i],b]),1)),col,sh}), solid_=(L,col,sh)=>({q:[poly(blob(L),1)],col,sh});
+    const group=parts=>{for(const p of parts) for(const q of p.q) brush(q,lw*2); for(const p of parts){const all=new Path2D(); p.q.forEach(q=>all.addPath(q)); g.fillStyle=p.sh; g.fill(all); g.save(); g.clip(all); g.translate(-U*.017,-U*.01); g.fillStyle=p.col; g.fill(all); g.restore()}};
+    const SK=['#CFC8B8','#8F8675'], TOP=['#F1EDE4','#B3AB9A'], SH=['#7d7462','#575042'], SHOE=['#F1EDE4','#B3AB9A'], GOLD=['#CDB87C','#8B7845'], PURPLE='#6844B4', PURPLE_W='#4B2E93', dep=(...q)=>q.reduce((a,b)=>a+pr(b)[2],0)/q.length, D=[];
+    { const a=pr([0,0,0]); g.fillStyle='rgba(8,7,6,.55)'; g.beginPath(); g.ellipse(a[0]+U*.13,a[1]+U*.02,U*.24,U*.055,0,0,TAU); g.fill() }      // shadow, back and to the right like the club's
+    const base=dep(J.waist,J.chest), front=sa>-.3, PEL=[[sp0(0,.045,0),.058],[sp0(0,-.045,0),.058],[sp0(0,.033,.07),.05],[sp0(0,-.033,.07),.05]], pel=solid_(PEL,...SH), legs=[];
+    for(const n of ['R','L']){const l=J[n], sg=n==='R'?1:-1, mid=[mix(l.hip[0],l.kn[0],.52),mix(l.hip[1],l.kn[1],.52),mix(l.hip[2],l.kn[2],.52)], cf=[mix(l.kn[0],l.ak[0],.3)-Math.cos(l.sh)*.010,mix(l.kn[1],l.ak[1],.3),mix(l.kn[2],l.ak[2],.3)-Math.sin(l.sh)*.010];
+      const shoe=solid_([[l.hl,.024],[l.ak,.02],[l.to,.018]],...SHOE), shin=chain([[l.kn,.034],[cf,.037],[l.ak,.019]],...SK), thigh=chain([[mid,.046],[l.kn,.034]],...SK), leg_=chain([[l.hip,.058],[mid,.055]],...SH);
+      legs.push([sg*ca,()=>group(front?[shoe,shin,thigh,leg_]:[thigh,leg_,shin,shoe])]);
+      const a=J['a'+n], on_=t=>a.w.map((v,i)=>mix(a.e[i],v,t)), kA=dep(a.side)+.012+sa*.03, up__=n==='R'?gw:hw, kF=up__>.3?dep(a.e,a.w)+(n==='L'?.06:0):kA, upper=[chain([[a.sh,.033],[a.e,.024]],...SK)], fore=[chain([[a.e,.024],[a.w,.017]],...SK),solid_([[a.w,.022],[[a.w[0]+(a.w[0]-a.e[0])*.16,a.w[1]+(a.w[1]-a.e[1])*.16*up__,a.w[2]+(a.w[2]-a.e[2])*.16],.02]],...SK)];
+      if(n==='R') fore.push(solid_([[on_(.74),.0215],[on_(.9),.0205]],'#2a251e','#1b1813'),solid_([[on_(.82).map((v,i)=>v+[-.2*gw,mix(1,.1,gw),gw][i]*.013),.0135]],...TOP));      // strap and face
+      if((kF>base)===(kA>base)) D.push([Math.max(kA,kF),()=>group([...upper,...fore])]); else D.push([kA,()=>group(upper)],[kF,()=>group(fore)])}
+    legs.sort((a,b)=>a[0]-b[0]);                            // far leg, hips, near leg, then the hips again without a line so the shorts are one piece
+    const sp=J.sp, shirt=solid_([[sp(0,.032,.075),.05],[sp(0,-.032,.075),.05],[sp(.014+b*.008,.05,.205+L_*.7),.062*big],[sp(.014+b*.008,-.05,.205+L_*.7),.062*big],[sp(0,.084,.27+L_*1.15),.034],[sp(0,-.084,.27+L_*1.15),.034]],...TOP);
+    D.push([base,()=>{legs[0][1](); group([pel]); legs[1][1](); g.save(); g.clip(pel.q[0]); g.fillStyle=pel.sh; g.fill(pel.q[0]); g.translate(-U*.017,-U*.01); g.fillStyle=pel.col; g.fill(pel.q[0]); g.restore(); group([shirt])}]);
+    D.push([dep(J.neck,J.head)+.03+Math.max(0,sa)*.12,()=>{group([chain([[J.neck,.03],[sp(.012+N_*.6,0,.36+L_),.028]],...SK)]); const cy_=Math.cos(lookY), sy_=Math.sin(lookY), cp_=Math.cos(lookP), sp_=Math.sin(lookP), hs=(f_,r_,u_)=>{const df=f_-.012, du=u_-.374, a=df*cp_-du*sp_, v=du*cp_+df*sp_; return sp(.012+N_+gw*.02+a*cy_-r_*sy_,a*sy_+r_*cy_,.374+L_-N_*.6-gw*.012+v)};
+      const f=solid_([[hs(.02,0,.402),.049],[hs(.026,0,.356),.03],[hs(.069,0,.382),.0075]],...SK), fill=p=>{g.fillStyle=p.sh;g.fill(p.q[0]);g.save();g.clip(p.q[0]);g.translate(-U*.017,-U*.01);g.fillStyle=p.col;g.fill(p.q[0]);g.restore()};
+      brush(f.q[0],lw*2); fill(f);
+      /* a football helmet a size too big: a shell round the head with an open front, a stripe and a cage. It is turned by its own wobble, not just by the head */
+      const cr=Math.cos(hat.r), sr=Math.sin(hat.r), cq=Math.cos(hat.p), sq=Math.sin(hat.p), cw=Math.cos(hat.y), sw_=Math.sin(hat.y), RF=.096, RR=.087, RU=.092;
+      const T_=(x,y,z)=>{const y1=y*cr-z*sr, z1=y*sr+z*cr, x2=x*cq-z1*sq, z2=z1*cq+x*sq; return pr(hs(.008+x2*cw-y1*sw_,x2*sw_+y1*cw,.41+hat.z+z2))};
+      const o_=T_(0,0,0)[2], w0=[(T_(1,0,0)[2]-o_)/RF,(T_(0,1,0)[2]-o_)/RR,(T_(0,0,1)[2]-o_)/RU], wl=Math.hypot(...w0), w=w0.map(v=>v/wl);      // toward the viewer, in the shell's own round space
+      const Q=(a,e)=>[Math.cos(e)*Math.cos(a),Math.cos(e)*Math.sin(a),Math.sin(e)], on=(q,k_=1)=>{const h=Math.hypot(q[0],q[1])||1, cz=q[0]/h, jaw=Math.exp(-(((cz-.5)/.42)**2)); return T_(q[0]*RF*k_*(q[0]<0?1.13:1),q[1]*RR*k_,Math.max(q[2]*RU*k_*(q[2]>0?1-.05*q[0]:1),-.05-.026*jaw))}, dw=q=>q[0]*w[0]+q[1]*w[1]+q[2]*w[2], unit_=q=>{const l=Math.hypot(...q)||1; return q.map(c_=>c_/l)};
+      const seen_=L=>{const o=[]; let out=null; const n=L.length, st=L.findIndex((q,i)=>dw(q)>=0&&dw(L[(i+n-1)%n])<0); if(st<0) return dw(L[0])>=0?poly(L.map(q=>on(q)),1):null;      // the part of a patch on this side of the shell, closed along the outline
+        const cross=(a,b)=>{const da=dw(a), t=da/(da-dw(b)); return unit_(a.map((v,i)=>mix(v,b[i],t)))};
+        for(let m=0;m<=n;m++){const a=L[(st+m+n-1)%n], b=L[(st+m)%n], va=dw(a)>=0, vb=dw(b)>=0; if(!va&&vb){const c_=cross(a,b); if(out) for(let q=1;q<8;q++) o.push(unit_(out.map((v,i)=>mix(v,c_[i],q/8)))); o.push(c_); out=null} if(va&&!vb){out=cross(a,b); o.push(out)} if(vb&&m<n) o.push(b)}
+        return o.length>2?poly(o.map(q=>on(q)),1):null};
+      const dots=[]; for(let e=-7;e<=8;e++) for(let a=0;a<28;a++) dots.push(on(Q(a/28*TAU,e/8*Math.PI/2))); const shell={q:[poly(hull(dots),1)],col:GOLD[0],sh:GOLD[1]};
+      const seg=(n,h)=>[...Array(n+1)].map((_,i)=>h(i/n)), AZ=.98, line=(L,n=6)=>L.flatMap((p,i)=>{const q=L[(i+1)%L.length]; return seg(n,t=>Q(mix(p[0],q[0],t),mix(p[1],q[1],t))).slice(0,-1)}), mouth=seen_(line([[-1.02,.2],[-.7,.36],[0,.42],[.7,.36],[1.02,.2],[1.06,-.12],[.74,-.36],[.66,-.95],[-.66,-.95],[-.74,-.36],[-1.06,-.12]],5));
+      const stripe=seen_([...seg(18,t=>[mix(.3,Math.PI-.15,t),1]),...seg(18,t=>[mix(Math.PI-.15,.3,t),-1])].map(([e,k_])=>{const q=[Math.cos(e),.17*k_,Math.sin(e)], l=Math.hypot(...q); return q.map(c_=>c_/l)}));
+      const th=-.3*clamp((w[0]+.35)/.35), near_=[], far_=[], bar=(a0,e0,a1,e1)=>{let run_=null, side=null; for(const [q,p] of seg(16,t=>{const a=mix(a0,a1,t), q=Q(a,mix(e0,e1,t)); return [q,on(q,1+.25*Math.cos(clamp(a/1.02,-1,1)*Math.PI/2)**.7)]})){const s_=dw(q)>=th; if(s_!==side){const last=run_&&run_[run_.length-1]; run_=last?[last]:[]; (s_?near_:far_).push(run_); side=s_} run_.push(p)}};      // each bar is cut where it passes round the shell: the near part goes over it, the far part shows past its edge
+      bar(-1,-.02,1,-.02); bar(-.92,-.42,.92,-.42); bar(-.8,-.82,.8,-.82); bar(.3,-.02,.24,-.82); bar(-.3,-.02,-.24,-.82); bar(.92,-.02,.8,-.82); bar(-.92,-.02,-.8,-.82);
+      const bars=L=>{const B=L.filter(l=>l.length>1).map(l=>poly(l)); B.forEach(b_=>brush(b_,U*.021)); B.forEach(b_=>brush(b_,U*.0105,PURPLE))};
+      brush(shell.q[0],lw*2); bars(far_); fill(shell); g.save(); g.clip(shell.q[0]); if(stripe){g.fillStyle=PURPLE; g.fill(stripe)}
+      for(const d of [1,-1]){                              // each side: vents, and a plain block W, outlined
+        for(const V of [[[.86,.66],[1.3,.9],[1.32,.78]],[[1.5,-.36],[1.95,-.3],[1.84,-.48]]]){const v=seen_(line(V.map(([a,e])=>[a*d,e]),3)); if(v){g.fillStyle='#2a241a'; g.fill(v)}}
+        const mid=[1.8*d,.32], spot=(x,y)=>Q(mid[0]+x/Math.cos(mid[1]+y),mid[1]+y);
+        const W0=[[0,1],[.2,1],[.3,.4],[.41,1],[.59,1],[.7,.4],[.8,1],[1,1],[.81,0],[.61,0],[.5,.56],[.39,0],[.19,0]], wd=seen_(W0.flatMap((p,i)=>{const q=W0[(i+1)%W0.length]; return seg(3,t=>spot((mix(p[0],q[0],t)-.5)*.8,(mix(p[1],q[1],t)-.5)*.6)).slice(0,-1)}));
+        if(wd&&dw(Q(...mid))>-.2){g.lineJoin='miter'; g.miterLimit=2.5; g.strokeStyle='#F7F4EC'; g.lineWidth=U*.015; g.stroke(wd); g.lineJoin='round'; g.fillStyle=PURPLE_W; g.fill(wd)} }
+      if(mouth){brush(mouth,lw*1.1); g.clip(mouth); g.fillStyle='#1b1813'; g.fill(mouth); fill(f)} g.restore(); for(const d of [1,-1]){const L=[Q(1.42*d,-.12),Q(1.12*d,-.34),Q(.8*d,-.56),Q(.35*d,-.66),Q(0,-.68)]; const c0=L.findIndex(q=>dw(q)>0); let c1=c0; while(c1>=0&&c1<L.length&&dw(L[c1])>0) c1++; L.splice(c1<0?0:c1); L.splice(0,Math.max(0,c0)); if(c0>=0&&L.length>1){const st_=poly(L.map(q=>on(q,1.02))); brush(st_,U*.026); brush(st_,U*.012,'#E4DFD2')}} bars(near_)}]);
+    D.sort((a,b)=>a[0]-b[0]).forEach(d=>d[1]());
+    if(tap.t>HIT&&tap.t<HIT+.3){const t=(tap.t-HIT)/.3, c_=pr(J.aR.w), n_=pr(J.chest), A0=Math.atan2(c_[1]-n_[1]-U*.05,c_[0]-n_[0]); for(const o of [-.6,0,.6]){const A=A0+o, r0=U*(.07+.035*t), r1=r0+U*.05*(1-t*.6); brush(poly([[c_[0]+Math.cos(A)*r0,c_[1]+Math.sin(A)*r0],[c_[0]+Math.cos(A)*r1,c_[1]+Math.sin(A)*r1]]),lw*1.6*(1-t),PAPER)}}
+    g=G;      // hand the pen back to the opening scene
+  }
+  /* the head looks at the pointer (or a finger on the screen), as far as a neck allows: about 70 degrees to a side, a little up or down */
+  let eye=null, gone=0, side_=0;
+  addEventListener('pointermove',e=>{if(e.pointerType!=='touch') eye=[e.clientX,e.clientY]},{passive:true});
+  document.documentElement.addEventListener('pointerleave',()=>eye=null);
+  const finger=e=>{const t=e.touches[0]; if(t){clearTimeout(gone);eye=[t.clientX,t.clientY]}};
+  addEventListener('touchstart',finger,{passive:true}); addEventListener('touchmove',finger,{passive:true}); for(const n of ['touchend','touchcancel']) addEventListener(n,()=>{clearTimeout(gone);gone=setTimeout(()=>eye=null,900)},{passive:true});
+  function gaze(dt){
+    let y=0, p=0;
+    if(eye){
+      const q=at(sNow), b=under.getBoundingClientRect(), dx=eye[0]-b.left-q.x, dy=eye[1]-b.top-(q.y-Hh*.72), a=Math.atan2(dy/S_+Hh*.8,dx)-face; let rel=Math.atan2(Math.sin(a),Math.cos(a));      // where the pointer is, as a direction on the ground, turned a touch toward us
+      if(Math.abs(rel)>2.3&&side_) rel=Math.abs(rel)*side_; else side_=Math.sign(rel);       // straight behind: stay on the shoulder already chosen, never whip round
+      const lim=mix(1.22,.95,run); y=lim*Math.tanh(rel/lim*1.05); p=clamp(-dy/Hh*.1,-.26,.17);
+    } else side_=0;
+    y=mix(y,.26,gw); p=mix(p,-.74,gw);                      // down at the wrist
+    const e=1-Math.exp(-dt*mix(6.5,11,gw)), w=11; turning=look>0||tap.t>0||Math.abs(y-lookY)+Math.abs(p-lookP)>.004; lookV=clamp(lookV+((y-lookY)*w*w-2*w*lookV)*dt,-4.6,4.6); lookY=clamp(lookY+lookV*dt,-1.22,1.22); lookP+=(p-lookP)*e;
+  }
+  /* opening a row (not closing it): one look at the wrist. While it plays, more clicks change nothing: not its length, not its place */
+  /* crossing the start or the finish: his left hand comes over and presses the watch. At the finish he keeps looking, to read his time */
+  const HIT=.36, press_=end=>{if(calm.matches) return; look=0; tap.t=.001; tap.end=end}, bell=(t,a,b,c,d)=>{const f=x=>x*x*(3-2*x); return f(k(t,a,b))*(1-f(k(t,c,d)))};
+  const LOOK=1.7; under.addEventListener('toggle',e=>{if(!look&&!tap.t&&!calm.matches&&e.target.matches('.made[open]')) look=.001},true);
+  const put=()=>{const q=at(sNow); cv.style.transform=`translate(${(q.x-Hh).toFixed(2)}px,${(q.y-Hh*2*.86).toFixed(2)}px)`; const c=air%1, in_=c<.42?.5-.5*Math.cos(c/.42*Math.PI):.5+.5*Math.cos((c-.42)/.58*Math.PI); paint(face,phase,run,calm.matches?0:in_*mix(.7,1,tired)*(1-run*.55),tired)};      // in quicker than out
+  /* the helmet is loose: gravity holds it down, each step can lift it off, and it rocks, tips and turns late */
+  function wobble(dt,unit){
+    const u=pose(phase,run,0,tired).head[2], uv=hat.u===null?0:(u-hat.u)/dt, dv=clamp(uv-hat.uv,-.5,.5), df=clamp((vel-hat.fv)/unit,-.4,.4), dl=clamp(lookV-hat.lv,-1.5,1.5); hat.u=u; hat.uv=uv; hat.fv=vel; hat.lv=lookV;
+    hat.zv-=dv*.8; hat.pv+=dv*1.1+df*.6; hat.yv-=dl*.4; hat.rv+=dv*.2;
+    const p0=-.02-.1*gw, r0=.03+.045*run*Math.cos((phase-.2)*TAU);
+    for(let i=0;i<4;i++){const h=dt/4;
+      hat.zv-=11*h; hat.z+=hat.zv*h; if(hat.z<0){hat.z=0; hat.rv+=hat.zv*.25; hat.zv*=-.32} if(hat.z>.026){hat.z=.026;hat.zv*=-.2}
+      hat.pv+=(-85*(hat.p-p0)-6*hat.pv)*h; hat.p=clamp(hat.p+hat.pv*h,-.3,.24);
+      hat.rv+=(-75*(hat.r-r0)-6*hat.rv)*h; hat.r=clamp(hat.r+hat.rv*h,-.24,.26);
+      hat.yv+=(-60*hat.y-6.5*hat.yv)*h; hat.y=clamp(hat.y+hat.yv*h,-.42,.42)}
+    return Math.abs(hat.pv)+Math.abs(hat.rv)+Math.abs(hat.yv)+hat.z*20>.05;
+  }
+  /* how he gets about: one running pace for everything, coming in, following the scroll, turning back and going home. He eases into it and out of it, and never changes it suddenly.
+     The scroll only says where he is heading. If it outruns him he lifts the pace a little, gradually; if it still gets away he waits just out of sight and runs back in, at the same pace, once it slows */
+  const PACE=3, LIFT=1.25; let quick=1, sc=0, relWas=null, behind=0;
+  function travel(goal,dt,unit){
+    const rel=-under.getBoundingClientRect().top, row=y=>P[clamp(Math.round((y-P[0].y)/6),0,P.length-1)].s, top=row(rel-19), low=row(rel+innerHeight+Hh*1.1), soft=x=>x*x*(3-2*x); let was=sNow;
+    sc+=((relWas===null?0:(rel-relWas)/dt)-sc)*(1-Math.exp(-dt*7)); relWas=rel;
+    if(!mode) mode=sNow>0?'run':'home';
+    if(goal<=0) mode='home'; else if(mode==='home'){ mode='run'; behind=0; if(sNow<1) vel=PACE*unit }      // he is already running when he comes into view
+    const yS=(at(sNow).y-rel)/innerHeight, gap=(mode==='home'?-1e6:goal-sNow), up=gap>0?soft(k(yS,.36,.1)):soft(k(yS,.8,1));
+    quick+=(mix(1,LIFT,up)-quick)*(1-Math.exp(-dt*2.2)); const full=PACE*unit*quick;
+    if(behind){                                            // out of sight, above (1) or below (-1), until the scroll has nearly stopped or turned round
+      const at_=behind>0?top:low; if((goal-at_)*behind<=0)behind=0; else if(sc*behind>110){ sNow=at_; vel=full*behind; face=at(at_).a+(behind<0?Math.PI:0); return vel*dt } else { behind=0; was=sNow=at_; vel=full*Math.sign(gap||1) } }
+    vel+=(clamp(gap*2.4,-full,full)-vel)*(1-Math.exp(-dt*10)); sNow=clamp(sNow+vel*dt,0,tot);
+    if(mode==='home'){ if(sNow<1||sNow>low){sNow=0;vel=0;return 0} return sNow-was }
+    if(Math.abs(goal-sNow)<.3&&Math.abs(vel)<6){sNow=goal;vel=0}
+    if(sNow<top&&goal>top){behind=1;sNow=top;return vel*dt} if(sNow>low&&goal<low){behind=-1;sNow=low;return vel*dt}
+    return sNow-was;
+  }
+  function step(ts){
+    const dt=clamp((ts-lastT)/1000||.016,.001,.05);      // never zero: the first frame can be stamped before the clock was read
+     lastT=ts; const unit=Hh*.94, g0=goalS(), goal=g0>0?Math.max(g0,sS-unit*.8):0;      // once he sets off he runs right up to the start line, however small the scroll
+    const ds=travel(goal,dt,unit), sp=Math.min(Math.abs(ds)/dt/unit,40), want=clamp((sp-.12)/1.1); run+=(want-run)*(1-Math.exp(-dt*(want>run?9:3.2))); if(run<.012) run=0;
+    pace+=(Math.max(1.65*Math.tanh(sp/STRIDE/1.65),run>.03?1*Math.min(1,run*2.5):0)-pace)*(1-Math.exp(-dt*5));      // feet keep up with the ground until he is sprinting
+    phase+=pace*dt;
+    const h=at(sNow).a+(goal-sNow<-5?Math.PI:0), turnBy=Math.atan2(Math.sin(h-face),Math.cos(h-face)); face+=turnBy*(1-Math.exp(-dt*9));
+    const effort=1-Math.exp(-sp/3.6), aim=64+124*effort; hr+=(aim-hr)*(1-Math.exp(-dt/(aim>hr?1.9:5.5))); thump+=dt*hr/60; mps+=(sp*1.75-mps)*(1-Math.exp(-dt*3));
+    tired=clamp((hr-76)/96); air+=dt*mix(.27,.85,tired);           // breath follows the heart
+    if(mode==='run'&&armed&&!going&&!done&&!tap.t&&vel>0&&sNow<sS&&(sS-sNow)/vel<HIT) press_(false);      // so the hand lands as he crosses the line
+    if(tap.t){ tap.t+=dt; const t=tap.t, hold=tap.end?1.9:.62; gw=bell(t,0,.27,hold,hold+.42); hw=bell(t,.04,.3,.54,.84); dip=bell(t,.25,HIT,.42,.54); if(t>hold+.42){tap.t=0;gw=hw=dip=0} }
+    else if(look){look+=dt; if(look>=LOOK) look=0; const q=clamp(Math.min(look/.4,(LOOK-look)/.5)); gw=look?q*q*(3-2*q):0}
+    const still=sNow===goal&&run===0, loose=wobble(dt,unit); if(!still||turning||loose||(odd^=1)) put();                    // half rate while only breathing
+    gaze(dt); laps(); dial(dt); if(near||seen>0) requestAnimationFrame(step); else on=false;      // let the watch finish leaving
+  }
+  const wake=()=>{if(calm.matches){const s_=goalS(); if(s_!==sNow){sNow=s_;face=at(sNow).a;run=0;put()} return} if(!on&&near){on=true; lastT=performance.now(); requestAnimationFrame(step)}};
+  /* ---------- the watch: starts when the runner sets off, stops at the bottom of the page, keeps the best time in this browser ---------- */
+  const W_=$('watch'), wc=$('w-cv'), wn={textContent:'0 m'}, ringEl={style:{strokeDashoffset:1}}, KEYB='ek-best'; let armed=false, t0=0, held=0, going=false, done=false, tick_=0;
+  const CAP=599900;                                         // 9:59.9: the clock stops here rather than running for ever
+  const clock=ms=>{const t=Math.floor(clamp(ms,0,CAP)/100), sc=Math.floor(t/10)%60; return Math.floor(t/600)+':'+String(sc).padStart(2,'0')+'.'+t%10};
+  let txt='0:00.0', drawn='', wx=.33, wy=-.25, seen=0, hov=null;
+  addEventListener('pointermove',e=>{ if(e.pointerType==='touch'||calm.matches) return; const b=W_.getBoundingClientRect(), nx=(e.clientX-b.left-b.width/2)/(b.width/2), ny=(e.clientY-b.top-b.height/2)/(b.height/2); hov=Math.abs(nx)<1.12&&Math.abs(ny)<1.08?[clamp(nx,-1,1),clamp(ny,-1,1)]:null },{passive:true});
+  document.documentElement.addEventListener('pointerleave',()=>hov=null);
+  const show=ms=>{txt=clock(ms)};
+  /* the strap is two pieces, each a line of points that can lie straight or curl into the band. Places along it are named by the angle they reach once it is closed: 37 at the case, 180 at the middle of the back, 236 at the tip of the long piece */
+  const A_0=37, A_1=236, spd=a=>Math.hypot(1.66*Math.cos(a*Math.PI/180),1.06*Math.sin(a*Math.PI/180))*Math.PI/180, TURN=[...Array(A_1-A_0+1)].map((_,i)=>{const a=(A_0+i+.5)*Math.PI/180, f=Math.atan2(-1.06*Math.sin(a),1.66*Math.cos(a)); return f>0?f-TAU:f});
+  const strand=(c,up,out_=0)=>{let y=.999, z=-.133; return TURN.map((f,i)=>{const a=A_0+i, t=f*c+out_*inOut(k(a,168,192)), p={y:y*up,z,ny:-Math.sin(t)*up,nz:Math.cos(t),q:mix(.67,.49,clamp((1-Math.cos(Math.min(a,180)*Math.PI/180))*.75-.12))}; const d=spd(a+.5); y+=Math.cos(t)*d; z+=Math.sin(t)*d; return p})};
+  const SLOTS=(()=>{const L=[]; let s_=0, next=0; for(let a=51;a<A_1-6;a+=.25){if(s_>=next-1e-6){L.push(a);next+=.224} s_+=spd(a)*.25} return L})();
+  const FALL=.31; let worn=false;                            // the strap is put on once; from then on the watch comes and goes already closed
+  function dial(dt=0){                                      // a running watch: slim case and lugs, four pushers, vented strap, a flat face with four readings; solid, seen a little from above
+    const go=calm.matches?0:clamp(vel/2600,-1,1), up_=W_.classList.contains('up'), ease=1-Math.exp(-dt*(hov?8:5.5));
+    /* coming out belongs to the scroll: from the moment the hole starts to leave until a little past the start of the run, every pixel moves it, either way. What follows, turning over and buckling up, plays by itself */
+    const s0_=$('track').offsetHeight-innerHeight, s1_=under.offsetTop+GO()+innerHeight*.22, q_=clamp((scrollY-s0_)/Math.max(1,s1_-s0_)), want_=q_<.42?q_/.42*.258:mix(.258,1,(q_-.42)/.58);
+    if(calm.matches) seen=+up_;
+    else if(worn){ const to=q_<.42?q_/.42*FALL:mix(FALL,1,(q_-.42)/.58), m_=dt/.95; seen+=clamp((to-seen)*(1-Math.exp(-dt*12)),-m_,m_); if(Math.abs(to-seen)<.0006) seen=to }
+    else if(seen>FALL||seen>FALL-.002&&want_>.999){ const on_=want_>(seen>FALL+.01?.88:.999)||seen>.8; seen=clamp(seen+(on_?dt:-dt*(want_>.3?2:3.5))/5.3,on_?FALL:FALL-.0021,1) }
+    else { const to=want_*FALL; seen+=(to-seen)*(1-Math.exp(-dt*16)); if(Math.abs(to-seen)<.0004) seen=to }
+    if(seen>=1) worn=true;
+    wx+=((hov?-hov[1]*.6:.33+go*.11)-wx)*ease; wy+=((hov?hov[0]*.72:-.25-go*.16)-wy)*ease;              // at most about 40 degrees, so the face can always be read
+    /* the watch comes out from under the hole, laid flat, straightening up as the page is scrolled */
+    const u=k(seen,0,FALL), sv=mix(.17,1,k(seen,FALL,1)), ease_=inOut(k(u,.2,1));
+    const part=(a,b)=>worn?1:inOut(k(sv,a,b)), fly=1, turn=worn?0:part(.19,.39), curlB=part(.23,.42), curlT=part(.25,.44), slide=worn?0:part(.27,.41)*(1-part(.45,.57)), hook=part(.57,.625), fold=part(.63,.725), hold=part(.7,.805), home=worn?inOut(k(seen,.08,.7)):part(.84,1), glide=worn?inOut(k(seen,.16,.76)):part(.29,.97), snap=worn?0:Math.sin(Math.PI*k(sv,.62,.66))+.7*Math.sin(Math.PI*k(sv,.8,.84)), show_=worn?0:part(.31,.45)*(1-home);      // float in flat, turn its back to us, wrap; feed the end through, pin it, fold it down, slide the loop over it; come round to face us
+    W_.style.opacity=scrollY<s0_-20?k(seen,.1,.24):1;      // if the scene already has the ball back, there is only ever one
+    W_.style.visibility=seen>0?'visible':'hidden';
+    if(seen<=0){drawn='';return} prs+=dt; const jolt_=calm.matches?0:Math.exp(-prs*7)*Math.sin(Math.min(prs*9,3.14))*home, tx=mix(mix(mix(.95,.4,ease_),.04,turn),wx,home)+jolt_*.05*Math.sign(which), ty=mix(mix(mix(.45,-.3,ease_),-2.58,turn),wy,home)-jolt_*.13, roll=mix(mix(mix(.4,-.14,ease_),1.5,turn),0,home);
+    const th=thump%1, beatS=calm.matches?1:1+.24*Math.exp(-th*7)+.1*Math.exp(-Math.abs(th-.26)*22), note=done||wn.textContent==='Time cap'?wn.textContent:going&&prs<1?'Start':'', dist=Math.round(Math.max(0,(sNow||0)-sS)/(Hh*.94)*1.75), fast=6.3*(1-Math.exp(-mps/6)), secs=mps>.25?Math.round(1000/fast/5)*5:0, pace_=secs&&secs<1200?Math.floor(secs/60)+':'+String(secs%60).padStart(2,'0'):'--', bpm=Math.round(hr);
+    const key=[txt,note,dist,pace_,bpm,beatS.toFixed(2),(+ringEl.style.strokeDashoffset).toFixed(3),Math.min(prs,1.2).toFixed(2),tx.toFixed(3),ty.toFixed(3),seen.toFixed(4),W_.clientWidth,innerHeight].join(); if(key===drawn) return; drawn=key;
+    const aside=(innerWidth<700?mix(.872,.8,turn):.74)*innerWidth, w=W_.clientWidth*1.96, h0=w*1.12, tall=seen<1, d=Math.min(tall?2:2.5,(devicePixelRatio||1)*(tall?1:1.25)), G=g; if(!w) return;
+    const y0=W_.offsetTop+W_.offsetHeight/2-h0/2, eT=tall?Math.max(0,y0)+4:0, eB=tall?Math.max(0,innerHeight-y0-h0)+4:0, hole_at=tall?place(camera(1),0,0):[0,0], hx=hole_at[0], eL=tall?Math.max(w*.62,W_.offsetLeft+W_.offsetWidth/2-hx+camera(1).r*4.4-w/2):0, pw=Math.round(w*d), cw_=Math.round((w+eL)*d), phh=Math.round((h0+eT+eB)*d);      // room to be laid out flat, only while it is
+    if(wc.width!==cw_||wc.height!==phh){wc.width=cw_;wc.height=phh; const S_y=wc.style; S_y.width=(w+eL).toFixed(2)+'px'; S_y.height=(h0+eT+eB).toFixed(2)+'px'; S_y.aspectRatio='auto'; S_y.transform=`translate(calc(-50% - ${(eL/2).toFixed(2)}px),calc(-50% + ${((eB-eT)/2).toFixed(2)}px))`}
+    const kick=calm.matches?0:prs<.05?prs/.05:prs<.17?1:Math.exp(-(prs-.17)*9), R0=pw*.2, flatR=tall?Math.min(camera(1).r*d/R0,innerHeight*.9*d/(9.8*R0)):1, R=R0*(1-kick*.018)*mix(flatR,1,glide)*(1+show_*.22)*(1-snap*.025), cx=mix((mix(hx,aside,tall?inOut(k(u,.04,.62)):0)-(W_.offsetLeft+W_.offsetWidth/2-w/2)+eL)*d,eL*d+pw*.494,glide)-R0*glide*(1.35*show_+(worn?0:.75)*Math.sin(Math.PI*home))-kick*pw*.007*Math.cos(which)-clamp(-ty-.28,0,.6)*R*1.35*(seen<1?home*home:1), cyE=mix((innerHeight*(.5+.2*(1-fly))-y0+eT)*d-R0*flatR*.42,(eT+h0*.452)*d,glide), fallU=u**.82, cy=u<1?mix((eT-y0+hole_at[1])*d,cyE,fallU*fallU*(3-2*fallU)):cyE+kick*pw*.004*Math.sign(which), cR=Math.cos(roll), sR=Math.sin(roll), cX=Math.cos(tx), sX=Math.sin(tx), cY=Math.cos(ty), sY=Math.sin(ty);
+    const at=(x,y,z)=>{const X=x*cY+z*sY, Z=-x*sY+z*cY; const Y=y*cX+Z*sX; return [cx+(X*cR+Y*sR)*R,cy-(Y*cR-X*sR)*R]}, ringAt=(q,z,n=72)=>[...Array(n)].map((_,i)=>at(Math.cos(i/n*TAU)*q,Math.sin(i/n*TAU)*q,z)), lw=R*.052;
+    g=wc.getContext('2d'); g.setTransform(1,0,0,1,0,0); g.clearRect(0,0,cw_,phh); g.lineCap=g.lineJoin='round';
+    const buried=()=>{ const under_g=1-k(u,.86,1); if(under_g<=0) return; const cr=under.querySelector('.crust').getBoundingClientRect(), y_a=(cr.top+cr.height*.44-y0+eT)*d, y_b=(cr.top+cr.height*.84-y0+eT)*d, m_=g.createLinearGradient(0,y_a,0,y_b); m_.addColorStop(0,`rgba(0,0,0,${1-under_g})`); m_.addColorStop(1,'#000'); g.save(); g.globalCompositeOperation='destination-in'; g.fillStyle=m_; g.fillRect(0,0,cw_,phh); g.restore() };      // below ground until it comes out into the dark
+    const lit=(q,col,sh,dx,dy=0)=>{g.fillStyle=sh;g.fill(q);g.save();g.clip(q);g.translate(-dx*R,-dy*R);g.fillStyle=col;g.fill(q);g.restore()};
+    const strap_=()=>{ // strap, far side first; where it turns away we see its inside
+      const IN=.11, METAL='#DAD7CF', METAL_D='#8D887C', T_=strand(curlT,1), B_=strand(curlB,-1,1.15*(1-fold)*k(curlB,.5,1)), END=[172,A_1], run_out=m=>m-56*slide*inOut(k(m,70,186));      // before it is fed through, the end of the long piece stops short of the buckle
+      const e_=(L,a_)=>{const a=L===B_?run_out(a_):a_, x=clamp(a-A_0,0,A_1-A_0), i=Math.min(x|0,A_1-A_0-1), f=x-i, p=L[i], q=L[i+1]; return {y:mix(p.y,q.y,f),z:mix(p.z,q.z,f),ny:mix(p.ny,q.ny,f),nz:mix(p.nz,q.nz,f),q:mix(p.q,q.q,f)}};
+      const lift=(L,a)=>L===B_?(IN+.03)*k(curlB,.6,1)*inOut(k(run_out(a),176,190))+fold*(.075*Math.sin(Math.PI*k(run_out(a),183,205))+.09*k(run_out(a),212,A_1)**2):0, half=(L,a)=>e_(L,a).q*(L===B_?mix(1,.86,k(a,146,166))*Math.sqrt(Math.max(0,1-k(a,A_1-15,A_1)**2)):1);      // past the buckle the long piece lies on the outside of the short one; its tip is round
+      const pt=(L,a,x,h)=>{const e=e_(L,a), H_=h+lift(L,a); return at(x,e.y+e.ny*H_,e.z+e.nz*H_)}, dep=e=>-e.y*sX+e.z*cY*cX, sees=e=>-e.ny*sX+e.nz*cY*cX>0, un=a=>1/spd(a);      // un: degrees to one unit of length
+      const box=(L,a,hx,l,rr,h)=>{const u=un(a); return [[1,1],[-1,1],[-1,-1],[1,-1]].flatMap(([sx,sy],n)=>[...Array(6)].map((_,m)=>{const A=(n*90+m*18)*Math.PI/180; return pt(L,a+(sy*(l-rr)+Math.sin(A)*rr)*u,sx*(hx-rr)+Math.cos(A)*rr,h)}))};
+      const cut=(L,f_)=>{ g.save(); g.fillStyle=INK;      // vents: straight on the edge nearer the case, rounded on the other
+        for(const a of SLOTS){ if(a>END[+(L===B_)]-(L===B_?8:13)) continue; const u=un(a), hx=e_(L,a).q*.55, hh=.05, C=[]; for(let m=0;m<=8;m++){const A=m/8*Math.PI/2; C.push([hx-.12+Math.cos(A)*.12,hh-.082+Math.sin(A)*.082])} for(let m=8;m>=0;m--){const A=m/8*Math.PI/2; C.push([-(hx-.12+Math.cos(A)*.12),hh-.082+Math.sin(A)*.082])} C.push([-hx-.012,-hh+.014],[-hx+.02,-hh],[hx-.02,-hh],[hx+.012,-hh+.014]);
+          if(f_(L,a)) g.fill(poly(C.map(([x,q])=>pt(L,a+q*u,x,f_.h)),1)) }
+        g.restore() };
+      const solid=(P,h0,h1,top,side)=>{const at_=h=>poly(P.map(([x,a])=>pt(T_,a,x,h)),1), hi=at_(h1); brush(at_(h0),lw*1.7); brush(hi,lw*1.7); for(let m=0;m<=5;m++) {brush(at_(mix(h0,h1,m/6)),1,side); g.fillStyle=side; g.fill(at_(mix(h0,h1,m/6)))} g.fillStyle=top; g.fill(hi); brush(hi,lw*.4)};
+      const qE=e_(T_,176).q, X0=qE+.15, X1=qE+.035, U_=un(182), hole_=360-SLOTS.reduce((m,a)=>Math.abs(a-174)<Math.abs(m-174)?a:m), turn_=(cx_,ca_,rr,m0,m1)=>[...Array(8)].map((_,m)=>{const A=mix(m0,m1,m/7); return [cx_+Math.cos(A)*rr,ca_+Math.sin(A)*rr*U_]}), Q9=Math.PI/2;
+      const frame=()=>solid([[X0,168],...turn_(X0-.17,194.5-.17*U_,.17,0,Q9),...turn_(-X0+.17,194.5-.17*U_,.17,Q9,2*Q9),[-X0,168],[-X1,168],...turn_(-X1+.09,190.3-.09*U_,.09,2*Q9,Q9),...turn_(X1-.09,190.3-.09*U_,.09,Q9,0),[X1,168]],-.03,.1,METAL,METAL_D);      // the metal bow on the end of the short piece
+      const farBar=()=>{g.save(); g.clip(poly(hull([-.02,.12].flatMap(h=>[[-X0-.2,187.5],[X0+.2,187.5],[X0+.2,200],[-X0-.2,200]].map(([x,a])=>pt(T_,a,x,h)))),1)); frame(); g.restore()};
+      const pin=()=>{
+        const a0=mix(170,hole_-1.5,k(curlT,.75,1)), n=8, up2=(1-hook)*curlT, E=[...Array(n+1)].map((_,m)=>{const t=m/n; return [mix(a0,195.6,t),mix(-.06,.02,k(curlT,.75,1))+.1*Math.sin(Math.min(1,t*1.9)*Q9)-.05*k(t,.85,1)+up2*t*.42]}), W_x=.085, B=new Path2D();
+        for(let m=0;m<n;m++) B.addPath(poly(hull([E[m],E[m+1]].flatMap(([a,h])=>[pt(T_,a,-W_x,h),pt(T_,a,W_x,h),pt(T_,a,-W_x,h+.055),pt(T_,a,W_x,h+.055)])),1)); brush(B,lw*1.5); g.fillStyle=METAL_D; g.fill(B); const f=poly([...E.map(([a,h])=>pt(T_,a,-W_x,h+.055)),...E.map(([a,h])=>pt(T_,a,W_x,h+.055)).reverse()],1); g.fillStyle=METAL; g.fill(f); brush(f,lw*.4) };
+      const aK=mix(60,159,hold), kp=sees(e_(T_,aK));        // the loop: a thin open hoop. It waits by the case, then slides up over the free end
+      const hoop=(()=>{ const u=un(aK), wall=.05, x1=e_(T_,aK).q+.035, h0=-IN-.03, h1=.225, a0=aK-.125*u, a1=aK+.125*u, ends=[a0,a1], M=[], rr=.07;
+        for(const [cx_,ch,m0] of [[x1-rr,h1-rr,0],[-x1+rr,h1-rr,1],[-x1+rr,h0+rr,2],[x1-rr,h0+rr,3]]) for(let m=0;m<=5;m++){const A=(m0+m/5)*Math.PI/2; M.push([cx_+Math.cos(A)*rr,ch+Math.sin(A)*rr,cx_+Math.cos(A)*(rr+wall),ch+Math.sin(A)*(rr+wall)])}
+        const n=M.length, In=ends.map(a=>M.map(q=>pt(T_,a,q[0],q[1]))), Out=ends.map(a=>M.map(q=>pt(T_,a,q[2],q[3]))), D3=(x,a,h)=>{const e=e_(T_,a); return dep({y:e.y+e.ny*h,z:e.z+e.nz*h})-x*sY*cX}, mid=(x1+wall/2), nearX=D3(1,aK,0)>D3(-1,aK,0)?1:-1, nearA=D3(0,a1,0)>D3(0,a0,0)?1:0;
+        return front=>{ const seg_=[]; for(let m=0;m<n;m++){const q=(m+1)%n, x=(M[m][2]+M[q][2])/2, h=(M[m][3]+M[q][3])/2, side=Math.abs(x)>x1-.02, f=side?x*nearX>0:kp?h>0:h<0; if(f===front) seg_.push([m,q,x,h])}
+          if(!seg_.length) return; const F=[]; for(const [m,q,x,h] of seg_){ const nx=(M[m][2]+M[q][2]-M[m][0]-M[q][0]), nh=(M[m][3]+M[q][3]-M[m][1]-M[q][1]), l=Math.hypot(nx,nh), out_=D3(x+nx/l,aK,h+nh/l)-D3(x,aK,h)>0, z=D3(x,aK,h);
+            if(out_) F.push([z+.02,[Out[0][m],Out[0][q],Out[1][q],Out[1][m]],Math.abs(nx)/l>.7?DEEP:h>0?STEEL:SIDE]); else F.push([z-.02,[In[0][m],In[0][q],In[1][q],In[1][m]],'#575042']);
+            F.push([D3(x,ends[nearA],h)+.01,[Out[nearA][m],Out[nearA][q],In[nearA][q],In[nearA][m]],'#A89E8A']) }
+          F.sort((a,b)=>a[0]-b[0]); for(const f of F) brush(poly(f[1],1),lw*1.7); for(const f of F){const p=poly(f[1],1); brush(p,1,f[2]); g.fillStyle=f[2]; g.fill(p)}
+          for(const E of [Out[nearA],In[nearA]]) for(const [m,q] of seg_) brush(poly([E[m],E[q]]),lw*.42) } })();
+      const items=[], bk=sees(e_(T_,182)); let framed=false;
+      for(const L of [T_,B_]){ const aE=END[+(L===B_)], N_=[]; for(let a=A_0;a<aE;a+=2.25) N_.push(a); N_.push(aE); const runs=[];
+        N_.forEach((a,i)=>{const v=sees(e_(L,a)), b=runs[runs.length-1]; if(!b||b.v!==v||!bk&&L===B_&&!b.tail&&a>180) runs.push({v,L,p:b?[N_[i-1],a]:[a],tail:L===B_&&a>180}); else if(b.v===v) b.p.push(a)});
+        for(const u of runs) if(u.p.length>1) items.push({...u,z:u.p.reduce((m,a)=>m+dep(e_(L,a)),0)/u.p.length}) }
+      if(curlB>.5) for(const u of items) if(u.L===B_){ const e=u.p[u.p.length-1]; if(bk){if(e>150) u.z=50+e} else if(u.tail) u.z=-50 }      // from behind, the free end is on top; from in front, everything on the outside is hidden first
+      items.sort((a,b)=>a.z-b.z); if(!bk){pin();frame()}
+      for(const u of items){ const {L,v,p}=u, mine=L===T_&&aK>=p[0]&&aK<=p[p.length-1]; if(bk&&!framed&&L===B_&&p[p.length-1]>150){framed=true;frame()} if(mine) hoop(false);
+        const all=new Path2D(), W=p.map(a=>half(L,a)+.001); for(let i=0;i<p.length-1;i++) all.addPath(poly(hull([[p[i],W[i]],[p[i+1],W[i+1]]].flatMap(([a,x])=>[pt(L,a,-x,0),pt(L,a,x,0),pt(L,a,-x,-IN),pt(L,a,x,-IN)])),1));
+        brush(all,lw*2); g.fillStyle=v?DEEP:DARK; g.fill(all); brush(all,1,v?DEEP:DARK); const h=v?0:-IN, edge_=(m0,m1)=>poly([...p.map((a,i)=>pt(L,a,W[i]*m0,h)),...p.map((a,i)=>pt(L,a,W[i]*m1,h)).reverse()],1), face_=edge_(-1,1); g.fillStyle=v?STEEL:'#7d7462'; g.fill(face_);
+        g.save(); g.clip(face_); g.fillStyle=v?SIDE:'#575042'; g.fill(edge_(.62,1.1)); g.restore(); brush(face_,lw*.55);
+        g.save(); g.clip(face_); const here=(L_,a)=>a>=p[0]-3&&a<=p[p.length-1]+3&&sees(e_(L_,a))===v; here.h=h; cut(L,here); g.restore();
+        if(mine&&!kp) hoop(true) }
+      if(bk){if(!framed) frame(); farBar(); pin()} if(kp) hoop(true);
+    };
+    if(cY*cX>=0) strap_();
+    for(const sg of [1,-1]) for(const x of [-1,1]){         // lugs: case and strap held together
+      const q=poly(hull([[.36,.86],[.66,.68],[.62,1.06],[.42,1.1]].flatMap(([a,b])=>[at(x*a,sg*b,-.02),at(x*a,sg*b*.99,-.26)])),1); brush(q,lw*2); lit(q,x<0?STEEL:SIDE,x<0?SIDE:DEEP,.03,.03)}
+    const push=a=>{const inn=a===which?kick*.105:0, L=[1,1.13-inn].map(q=>[Math.cos(a)*q,Math.sin(a)*q]), end=([x,y],n=16)=>[...Array(n)].map((_,i)=>{const o=Math.cos(i/n*TAU)*.13, z=Math.sin(i/n*TAU)*.062-.16; return at(x-Math.sin(a)*o,y+Math.cos(a)*o,z)}), q=poly(hull([...end(L[0]),...end(L[1])]),1); brush(q,lw*1.7); lit(q,STEEL,SIDE,.02,.04); const e=poly(end(L[1]),1); g.fillStyle=Math.cos(a)>0?DEEP:STEEL; g.fill(e); brush(e,lw*.5)};
+    const PUSH=[Math.PI-.44,Math.PI+.44,.44,-.44], near__=a=>Math.cos(a)*sY<0; PUSH.filter(a=>!near__(a)).forEach(push);          // the side turned toward us goes on top
+    const under_=[...ringAt(.93,-.36),...ringAt(1,-.2)], body=poly(hull([...under_,...ringAt(1,-.02)]),1), all=poly(hull([...under_,...ringAt(1,-.02),...ringAt(.95,.05)]),1); brush(all,lw*2);
+    g.fillStyle=DEEP; g.fill(body); g.save(); g.clip(body); g.fillStyle=SIDE; g.fill(poly(hull([...under_,...ringAt(1,-.02)].map(q=>[q[0]-R*.36,q[1]])),1)); g.restore(); PUSH.filter(near__).forEach(push);
+    if(cY*cX<0){                                            // from behind: a plain back with a round sensor window
+      const plate_=ringAt(.93,-.36), b_=poly(plate_,1); lit(b_,STEEL,SIDE,-.06,.05); brush(b_,lw*.7); const in_=poly(ringAt(.62,-.36),1); g.fillStyle=SIDE; g.fill(in_); brush(in_,lw*.5); const w_=poly(ringAt(.36,-.38),1); g.fillStyle=INK; g.fill(w_); for(const x of [-.14,.14]){const o_=poly([...Array(20)].map((_,i)=>at(x+Math.cos(i/20*TAU)*.07,Math.sin(i/20*TAU)*.07,-.38)),1); g.fillStyle='#7d7462'; g.fill(o_)}
+      strap_(); g=G; return }
+    const bez=poly(hull([...ringAt(1,-.02),...ringAt(.95,.05)]),1); lit(bez,'#FBF9F3','#D5CFC1',.1,.08); brush(poly(ringAt(1,-.02),1),lw*.5);
+    const hole=poly(ringAt(.9,.05),1), floor=ringAt(.9,-.05); g.fillStyle=DARK; g.fill(hole); g.save(); g.clip(hole);
+    const fl=poly(floor,1); g.fillStyle=TONE; g.fill(fl); g.save(); g.clip(fl); g.fillStyle='#F7F4EC'; g.fill(poly(floor.map(q=>[q[0]+R*.05,q[1]+R*.045]),1)); g.restore();
+    const pr=clamp(1-ringEl.style.strokeDashoffset), arc=n=>[...Array(n+1)].map((_,i)=>{const a=Math.PI/2-i/n*TAU*pr; return at(Math.cos(a)*.825,Math.sin(a)*.825,-.05)}); brush(poly(ringAt(.825,-.05),1),lw*.9,'#DAD3C3'); if(pr>.012) brush(poly(arc(72)),lw*1.15);
+    const o=at(0,0,-.05), ex=at(1,0,-.05), ey=at(0,1,-.05), fnt=n=>n+'px "Shippori Antique",sans-serif', cells=(t,big,small,y,size)=>{const wd=[...t].map(q=>q===':'||q==='.'?small:big); let x=-wd.reduce((a,b)=>a+b)/2; g.font=fnt(size); [...t].forEach((q,i)=>{g.fillText(q,x+wd[i]/2,y);x+=wd[i]})};
+    g.setTransform((ex[0]-o[0])/100,(ex[1]-o[1])/100,-(ey[0]-o[0])/100,-(ey[1]-o[1])/100,o[0],o[1]); g.textAlign='center'; g.fillStyle=g.strokeStyle=INK; g.lineWidth=2.4;      // the readings, printed in the plane of the face
+    g.beginPath(); g.moveTo(-70,-24); g.lineTo(70,-24); g.moveTo(-70,24); g.lineTo(70,24); if(!note){g.moveTo(0,24);g.lineTo(0,68)} g.stroke();
+    const n_=String(bpm), hw=n_.length*15.5; g.font=fnt(28); g.fillText(n_,13,-37); g.save(); g.translate(13-hw/2-16,-46.5); g.scale(beatS,beatS); g.beginPath(); g.moveTo(0,9.5); g.bezierCurveTo(-15,-1,-9.5,-12,-1.2,-7.2); g.quadraticCurveTo(0,-6.4,1.2,-7.2); g.bezierCurveTo(9.5,-12,15,-1,0,9.5); g.fill(); g.restore();
+    cells(txt,26.5,12.5,16,46);
+    if(note){g.font=fnt(22);g.fillText(note,0,50)} else {g.font=fnt(24);g.fillText(dist,-29,46);g.font=fnt(pace_.length>4?19.5:24);g.fillText(pace_,pace_.length>4?31:29,46);g.fillStyle='#575042';g.font=fnt(14.5);g.fillText('m',-23,62);g.fillText('/km',22,62)}
+    g.restore(); g.setTransform(1,0,0,1,0,0); brush(hole,lw*.75);
+    if(prs<.6&&!calm.matches){ const e=out(prs/.6), a=which; for(const o of [-.2,0,.2]){const b=a+o, u=[Math.cos(b),Math.sin(b)], r0=1.24+e*.16, r1=r0+.2*(1-e*.5); brush(poly([at(u[0]*r0,u[1]*r0,-.14),at(u[0]*r1,u[1]*r1,-.14)]),lw*1.5*(1-e),PAPER)} }      // the click
+    if(u<1) buried(); g=G;
+  }
+  document.fonts.ready.then(()=>{drawn='';dial()});
+  const time_=()=>Math.min(CAP,held+(going?performance.now()-t0:0));
+  const best=()=>{try{const b=+localStorage.getItem(KEYB);return b>0&&b<CAP?b:0}catch(_){return 0}};
+  let prs=9, which=.44;
+  const press=a=>{which=a;prs=0;drawn=''}, flash=id=>{const e=$(id); if(e){e.classList.add('hit');e.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>$(id)?.classList.remove('hit')))}};
+  function laps(){
+    if(!P.length||sNow===null) return; const from=under.offsetTop+GO();
+    if(sNow<sS){
+      if(going||held||done) press(-.44);                    // the lower button: clear
+      armed=true; going=done=false; held=0; show(0); wn.textContent=''; ringEl.style.strokeDashoffset=1; W_.classList.remove('done'); W_.disabled=true; W_.setAttribute('aria-label','Stopwatch');
+    } else if(armed&&!going&&!done&&!held){ going=true; t0=performance.now(); press(.44); flash('ln-s'); if(!tap.t) press_(false) }
+    W_.classList.toggle('up',armed&&scrollY>=from);
+    if((going||held)&&!done){
+      const t=time_(), over=t>=CAP, end=sNow>=sF; show(t); ringEl.style.strokeDashoffset=1-(end?1:clamp((sNow-sS)/(sF-sS))); wn.textContent=over?'Time cap':'';
+      if(over){going=false;held=CAP}
+      if(end){ going=false;done=true;held=t; press(.44); flash('ln-f'); press_(true); const b=best(), rec=!over&&(!b||t<b); if(rec)try{localStorage.setItem(KEYB,Math.round(t))}catch(_){}
+        wn.textContent=over||!b?'Finish':rec?'New best':'Best '+clock(b); W_.classList.add('done'); W_.disabled=false; W_.title='Run again'; W_.setAttribute('aria-label','Finished in '+clock(t)+'. Run again from the start.') }
+    }
+  }
+  function beat_(){tick_=0; laps(); if(calm.matches||!on) dial(.02)}
+  const poke=()=>{if(!tick_) tick_=requestAnimationFrame(beat_)};
+  addEventListener('scroll',poke,{passive:true}); addEventListener('resize',poke); poke();
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){if(going){held=time_();going=false;W_.dataset.wait=1}}else if(W_.dataset.wait){delete W_.dataset.wait;t0=performance.now();going=true;poke()}});      // a hidden tab doesn't count
+  W_.addEventListener('click',()=>scrollTo({top:under.offsetTop+GO()+2,behavior:calm.matches?'auto':'smooth'}));
+  let near=false;
+  const fresh=()=>{const y=P.length&&sNow!==null?at(sNow).y:null, w_=laidW, y_=laid.y0; pave(); if(!P.length) return; if(y!==null&&laidW===w_&&laid.y0===y_){wake();return} relWas=null; behind=0; if(y===null){sNow=goalS();face=at(sNow).a} else sNow=P[clamp(Math.round((y-P[0].y)/6),0,P.length-1)].s; put(); wake()};
+  const openRow=()=>{const e=location.hash.length>1&&document.getElementById(location.hash.slice(1)); if(e&&e.matches('.made')){e.open=true; e.scrollIntoView({block:'start',behavior:'instant'})}};
+  addEventListener('load',()=>setTimeout(openRow,80)); addEventListener('hashchange',openRow);
+  new ResizeObserver(fresh).observe(under); new IntersectionObserver(L=>{near=L[0].isIntersecting; if(near) wake()},{rootMargin:'100px'}).observe(under);
+  addEventListener('scroll',wake,{passive:true});
+}
+{
+  let to=0, at_=0, mine=-1, run_=false, t_=0; const RATE=.6, max=()=>document.documentElement.scrollHeight-innerHeight;
+  const glide=ts=>{
+    if(Math.abs(scrollY-mine)>3){run_=false;return}              // something else moved the page: let it
+    const dt=clamp((ts-t_)/1000,.001,.05); t_=ts; at_+=(to-at_)*(1-Math.exp(-dt*9)); if(Math.abs(to-at_)<.4) at_=to;
+    scrollTo({top:at_,behavior:'instant'}); mine=scrollY; if(at_!==to) requestAnimationFrame(glide); else run_=false};
+  addEventListener('wheel',e=>{
+    if(calm.matches||e.ctrlKey||e.metaKey||e.shiftKey||e.defaultPrevented||Math.abs(e.deltaX)>Math.abs(e.deltaY)) return;
+    const dy=e.deltaY*(e.deltaMode===1?18:e.deltaMode===2?innerHeight:1), m=max(); if((dy<0&&scrollY<=0)||(dy>0&&scrollY>=m-1)) return;      // at either end the page hands the wheel on
+    e.preventDefault(); if(!run_||Math.abs(scrollY-mine)>3) at_=to=mine=scrollY;
+    to=clamp(to+dy*RATE,0,m); if(!run_){run_=true;t_=performance.now();requestAnimationFrame(glide)}
+  },{passive:false});
+}
+function size(){
+  const r=$('stage').getBoundingClientRect(), d=Math.min(2,devicePixelRatio||1);
+  W=r.width; H=r.height; tall=H>W; LW=clamp(Math.min(W,H)*.0078,2.9,7.4);
+  cv.width=Math.round(W*d); cv.height=Math.round(H*d); g.setTransform(cv.width/W,0,0,cv.height/H,0,0);
+  plan();
+  read(); draw(now);
+}
+addEventListener('scroll',wake,{passive:true});
+const fit=new ResizeObserver(size); fit.observe($('stage'));
+size(); now=goal; draw(now);
+}
+</script>
+</body>
+</html>
