@@ -714,15 +714,28 @@ const wake=()=>{read();if(!live){live=true;last=performance.now();requestAnimati
           for(const E of [Out[nearA],In[nearA]]) for(const [m,q] of seg_) brush(poly([E[m],E[q]]),lw*.42) } })();
       const items=[], bk=sees(e_(T_,182)); let framed=false;
       for(const L of [T_,B_]){ const aE=END[+(L===B_)], N_=[]; for(let a=A_0;a<aE;a+=2.25) N_.push(a); N_.push(aE); const runs=[];
-        N_.forEach((a,i)=>{const v=sees(e_(L,a)), b=runs[runs.length-1]; if(!b||b.v!==v||!bk&&L===B_&&!b.tail&&a>180) runs.push({v,L,p:b?[N_[i-1],a]:[a],tail:L===B_&&a>180}); else if(b.v===v) b.p.push(a)});
-        for(const u of runs) if(u.p.length>1) items.push({...u,z:u.p.reduce((m,a)=>m+dep(e_(L,a)),0)/u.p.length}) }
+        N_.forEach((a,i)=>{const v=sees(e_(L,a)), b=runs[runs.length-1]; if(!b||b.v!==v||!bk&&L===B_&&!b.tail&&a>180) {let c_=N_[i-1]; if(b&&b.v!==v){let lo=c_, hi=a; for(let m=0;m<12;m++){const q=(lo+hi)/2; if(sees(e_(L,q))===v) hi=q; else lo=q} c_=(lo+hi)/2; if(c_-b.p[b.p.length-1]>.02) b.p.push(c_)} runs.push({v,L,p:b?[c_,a]:[a],tail:L===B_&&a>180})} else if(b.v===v) b.p.push(a)});
+        runs.forEach((u,i)=>{u.i=i}); for(const u of runs) if(u.p.length>1) items.push({...u,z:u.p.reduce((m,a)=>m+dep(e_(L,a)),0)/u.p.length}) }
       if(curlB>.5) for(const u of items) if(u.L===B_){ const e=u.p[u.p.length-1]; if(bk){if(e>150) u.z=50+e} else if(u.tail) u.z=-50 }      // from behind, the free end is on top; from in front, everything on the outside is hidden first
       items.sort((a,b)=>a.z-b.z); if(!bk){pin();frame()}
+      const seam=(u,w)=>{                                  // where the strap turns over, its cut edge carries on round: take away the outline that each half would put across it
+        const aj=w.i<u.i?u.p[0]:u.p[u.p.length-1], x_=sY*cX>0?-1:1, L=u.L; if(Math.abs(sY*cX)<.14) return;      // seen straight on there is no edge to show
+        g.save(); g.lineCap='butt';
+        const N_=18, sd=[u,w].map(q=>{const af=q.p[0]===aj; return {v:q.v,A:[...Array(N_+1)].map((_,m)=>aj+(af?1:-1)*m*1.6).filter(a=>a>=q.p[0]&&a<=q.p[q.p.length-1])}}), ed=(a,h,o=0)=>{const x=x_*half(L,a), b=pt(L,a,x,0), c=pt(L,a,x,-IN), m=Math.hypot(c[0]-b[0],c[1]-b[1])||1, e=h?c:b; return [e[0]+(c[0]-b[0])/m*o,e[1]+(c[1]-b[1])/m*o]};
+        if(sd.some(q=>q.A.length<3)){g.restore();return}
+        const [o_,i_]=sd[0].v?sd:[sd[1],sd[0]], all_=[...o_.A.slice(1).reverse(),...i_.A], c0=ed(all_[0],0), c1=ed(all_[all_.length-1],0), sh=g.createLinearGradient(...c0,...c1); sh.addColorStop(.15,DEEP); sh.addColorStop(.85,DARK);
+        g.fillStyle=sh; g.fill(poly([...all_.map(a=>ed(a,0)),...all_.map(a=>ed(a,1)).reverse()],1));
+        for(const q of sd) brush(poly(q.A.map(a=>ed(a,q.v?0:1))),lw*.55);
+        const run_=(q,T0=34)=>{const af=q.p[0]===aj, A=[...Array(35)].map((_,m)=>aj+(af?1:-1)*m*T0/34).filter(a=>a>=q.p[0]&&a<=q.p[q.p.length-1]), sp=Math.abs(A[A.length-1]-aj)||1; return A.map(a=>{const t=1-Math.abs(a-aj)/sp; return [a,t*t*(3-2*t)]})}, band=(A,h,f0,f1)=>g.fill(poly([...A.map(([a,t])=>ed(a,h,lw*f0(t))),...A.map(([a,t])=>ed(a,h,lw*f1(t))).reverse()],1));
+        const inn=run_(u.v?w:u), outr=run_(u.v?u:w); g.fillStyle=INK;      // each edge line runs on past the join and changes weight over a long, even stretch, on both of its sides
+        band(inn,1,t=>-.1*Math.min(1,t*8),t=>mix(.275,1,t)); band(inn,0,t=>-.3*Math.min(1,t*8),t=>.275*t); band(outr,1,t=>-.275*t,t=>.3*Math.min(1,t*8));
+        g.restore() };
       for(const u of items){ const {L,v,p}=u, mine=L===T_&&aK>=p[0]&&aK<=p[p.length-1]; if(bk&&!framed&&L===B_&&p[p.length-1]>150){framed=true;frame()} if(mine) hoop(false);
         const all=new Path2D(), W=p.map(a=>half(L,a)+.001); for(let i=0;i<p.length-1;i++) all.addPath(poly(hull([[p[i],W[i]],[p[i+1],W[i+1]]].flatMap(([a,x])=>[pt(L,a,-x,0),pt(L,a,x,0),pt(L,a,-x,-IN),pt(L,a,x,-IN)])),1));
         brush(all,lw*2); g.fillStyle=v?DEEP:DARK; g.fill(all); brush(all,1,v?DEEP:DARK); const h=v?0:-IN, edge_=(m0,m1)=>poly([...p.map((a,i)=>pt(L,a,W[i]*m0,h)),...p.map((a,i)=>pt(L,a,W[i]*m1,h)).reverse()],1), face_=edge_(-1,1); g.fillStyle=v?STEEL:'#7d7462'; g.fill(face_);
         g.save(); g.clip(face_); g.fillStyle=v?SIDE:'#575042'; g.fill(edge_(.62,1.1)); g.restore(); brush(face_,lw*.55);
         g.save(); g.clip(face_); const here=(L_,a)=>a>=p[0]-3&&a<=p[p.length-1]+3&&sees(e_(L_,a))===v; here.h=h; cut(L,here); g.restore();
+        u.done=true; for(const w of items) if(w.done&&w!==u&&w.L===L&&w.v!==v&&Math.abs(w.i-u.i)===1) seam(u,w);
         if(mine&&!kp) hoop(true) }
       if(bk){if(!framed) frame(); farBar(); pin()} if(kp) hoop(true);
     };
